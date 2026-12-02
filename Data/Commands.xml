@@ -110,6 +110,12 @@
 	<Command Name="/addene" Id="AddEnergy" Authority="0" /> <!-- /addene <points> -->
 	<Command Name="/addcmd" Id="AddCommand" Authority="0" /> <!-- /addcmd <points> -->
 	<Command Name="/autostat" Id="AutoStat" Authority="0" /> <!-- /autostat [status|off] or /autostat <min_free_points> <str%> <agi%> <vit%> <ene%> <cmd%> -->
+	<Command Name="/decstr" Id="DecStrength" Authority="0" /> <!-- /decstr <points>: LimitedUseCommand plugin -->
+	<Command Name="/decagi" Id="DecAgility" Authority="0" /> <!-- /decagi <points>: LimitedUseCommand plugin -->
+	<Command Name="/decvit" Id="DecVitality" Authority="0" /> <!-- /decvit <points>: LimitedUseCommand plugin -->
+	<Command Name="/decene" Id="DecEnergy" Authority="0" /> <!-- /decene <points>: LimitedUseCommand plugin -->
+	<Command Name="/deccmd" Id="DecCommand" Authority="0" /> <!-- /deccmd <points>: LimitedUseCommand plugin -->
+	<Command Name="/classup" Id="ClassUp" Authority="0" /> <!-- /classup: next class evolution, LimitedUseCommand plugin -->
 
 	<Command Name="/pkclear" Id="PkClear" Authority="0" /> <!-- /pkclear: clears the PK status, IGCCommon.ini [PKClear] -->
 	<Command Name="/reset" Id="Reset" Authority="0" /> <!-- /reset [auto|off]: character reset, IGCCommon.ini [ResetCMD] -->
@@ -133,9 +139,12 @@
 	<Command Name="/antilag" Id="AntiLagInfo" Authority="0" /> <!-- /antilag: help of the AntiLag system -->
 
 	<Command Name="/ware" Id="Ware" Authority="0" /> <!-- /ware <number>: switches the warehouse -->
+	<Command Name="/huntware" Id="OpenWarehouse" Authority="0" /> <!-- /huntware: opens the warehouse, LimitedUseCommand plugin -->
+	<Command Name="/huntshop" Id="OpenShop" Authority="0" /> <!-- /huntshop: opens the ShopList.xml shop with NPCIndex -1, LimitedUseCommand plugin -->
 	<Command Name="/clearinv" Id="ClearInventory" Authority="0" /> <!-- /clearinv: deletes equipped items, inventory, Zen and Ruud -->
 	<Command Name="/clearbag" Id="ClearBag" Authority="0" /> <!-- /clearbag: deletes the inventory items, also the Clear Inventory button -->
 	<Command Name="/cleareventinv" Id="ClearEventInventory" Authority="0" /> <!-- /cleareventinv: deletes the event inventory items -->
+	<Command Name="/overlap" Id="OverlapExchange" Authority="0" /> <!-- /overlap: exchanges items by Plugins\ItemOverlapUpgrade.xml, Item Overlap plugin -->
 
 	<Command Name="/offtrade" Id="OffTrade" Authority="0" /> <!-- /offtrade: offline personal store, also the Off Trade button -->
 	<Command Name="/offlevel" Id="OffLevel" Authority="0" /> <!-- /offlevel: offline levelling, also the Off Level button -->

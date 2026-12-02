@@ -15,6 +15,7 @@
 //
 // ### Shops::ShopList::Shop ###
 //	NPCIndex: Index of NPC, see MonsterList.xml
+//		~ -1: No NPC, the shop of the /huntshop command (Commands.xml, Id OpenShop, Limited Use Command plugin); the first such entry counts on every server, MapNumber, PosX, PosY, Dir, GuildMaster and BattleCore are not used
 //	PosX: X Coordinate of Shop NPC
 //	PosY: Y Coordinate of Shop NPC
 //	Dir: Position NPC looks at after spawn
@@ -128,6 +129,8 @@
 		<Shop NPCIndex="686" MapNumber="79"	PosX="58" PosY="63" Dir="2" VipType="-1" GMShop="0" BattleCore="1" FileName="NPC(686)_Sophia_(repair)_B.xml" SpeakTexts="-1" SpeakInterval="6400" RandomText="0" />
 		<Shop NPCIndex="687" MapNumber="79"	PosX="62" PosY="42" Dir="3" VipType="-1" GMShop="0" BattleCore="1" FileName="NPC(687)_Bolo_(repair)_B.xml" SpeakTexts="-1" SpeakInterval="6400" RandomText="0" />
 		<Shop NPCIndex="688" MapNumber="79"	PosX="43" PosY="46" Dir="3" VipType="-1" GMShop="0" BattleCore="1" FileName="NPC(688)_Christine_B.xml" SpeakTexts="-1" SpeakInterval="6400" RandomText="0" />
+	<!-- /huntshop command, no NPC -->
+		<Shop NPCIndex="-1" MapNumber="0" PosX="0" PosY="0" Dir="0" VipType="-1" GMShop="0" GuildMaster="0" BattleCore="0" FileName="NPC(239)_Arena_Guard.xml" SpeakTexts="-1" SpeakInterval="6400" RandomText="0" />
 	</ShopList>
 	
 	<TextList>

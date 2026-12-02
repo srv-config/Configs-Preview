@@ -12,7 +12,7 @@
 -- Client half: Data\Custom\Scripts\UI\Windows\SkinShop.lua
 --
 -- The catalogue is Config\SkinShop.xml; the client reads the same file
--- encrypted as Data\Local\SkinShop.bmd, so both have to match. The texts,
+-- encrypted as Data\Local\SkinShop.xdc, so both have to match. The texts,
 -- the skin names included, are on the client (CustomText.xml, section
 -- SkinShop): the server only sends numbers.
 --

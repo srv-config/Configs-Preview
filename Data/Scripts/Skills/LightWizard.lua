@@ -184,7 +184,7 @@ function MagicalShot_LightWizard(oPlayer, oTarget, InDamage)
 		MagicAttackPower = Formula.GetValue(FORMULA_TYPE_COMBATPOWER, 202, Energy)
 	end
 
-	local OutDamage = (InDamage * 1.0) * MagicAttackPower / 100
+	local OutDamage = InDamage * MagicAttackPower / 100
 
 	return OutDamage
 end
@@ -198,7 +198,7 @@ function ShiningBird(oPlayer, oTarget, InDamage, BarrageCount)
 		MagicAttackPower = Formula.GetValue(FORMULA_TYPE_COMBATPOWER, 202, Energy)
 	end
 
-	local OutDamage = (InDamage * 1.0) * MagicAttackPower / 100
+	local OutDamage = InDamage * MagicAttackPower / 100
 
 	return OutDamage
 end
@@ -346,7 +346,7 @@ function EarthPrisonStrengthener_LightWizard(oPlayer, oTarget)
 end
 
 -- SkillID: 843, Shining Bird Strengthener
-function ShiningBirdStrengthener(oPlayer, oTarget, InDamage, BarrageCount, SkillTreeValue)
+function ShiningBirdStrengthener(oPlayer, oTarget, InDamage, BarrageCount)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local MagicAttackPower = 100
 
@@ -354,13 +354,13 @@ function ShiningBirdStrengthener(oPlayer, oTarget, InDamage, BarrageCount, Skill
 		MagicAttackPower = Formula.GetValue(FORMULA_TYPE_COMBATPOWER, 202, Energy)
 	end
 
-	local OutDamage = ((InDamage * 1.0) * (MagicAttackPower + SkillTreeValue)) / 100
+	local OutDamage = InDamage * MagicAttackPower / 100
 
 	return OutDamage
 end
 
 -- SkillID: 844, Shining Bird Mastery
-function ShiningBirdMastery(oPlayer, oTarget, InDamage, BarrageCount, SkillTreeValue)
+function ShiningBirdMastery(oPlayer, oTarget, InDamage, BarrageCount)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local MagicAttackPower = 100
 
@@ -368,13 +368,13 @@ function ShiningBirdMastery(oPlayer, oTarget, InDamage, BarrageCount, SkillTreeV
 		MagicAttackPower = Formula.GetValue(FORMULA_TYPE_COMBATPOWER, 202, Energy)
 	end
 
-	local OutDamage = ((InDamage * 1.0) * (MagicAttackPower + SkillTreeValue)) / 100
+	local OutDamage = InDamage * MagicAttackPower / 100
 
 	return OutDamage
 end
 
 -- SkillID: 846, Dragon Violent Strengthener
-function DragonViolentStrengthener(oPlayer, oTarget, InDamage, BarrageCount, SkillTreeValue)
+function DragonViolentStrengthener(oPlayer, oTarget, InDamage, BarrageCount)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local MagicAttackPower = 100
 
@@ -385,16 +385,16 @@ function DragonViolentStrengthener(oPlayer, oTarget, InDamage, BarrageCount, Ski
 	local OutDamage = 0
 
 	if (BarrageCount == 1) then
-		OutDamage = ((InDamage * 1.0) * (MagicAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 1.0) * MagicAttackPower / 100
 	elseif (BarrageCount == 2) then
-		OutDamage = ((InDamage * 1.0) * (MagicAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 1.0) * MagicAttackPower / 100
 	end
 
 	return OutDamage
 end
 
 -- SkillID: 847, Dragon Violent Mastery
-function DragonViolentMastery(oPlayer, oTarget, InDamage, BarrageCount, SkillTreeValue)
+function DragonViolentMastery(oPlayer, oTarget, InDamage, BarrageCount)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local MagicAttackPower = 100
 
@@ -405,9 +405,9 @@ function DragonViolentMastery(oPlayer, oTarget, InDamage, BarrageCount, SkillTre
 	local OutDamage = 0
 
 	if (BarrageCount == 1) then
-		OutDamage = ((InDamage * 1.0) * (MagicAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 1.0) * MagicAttackPower / 100
 	elseif (BarrageCount == 2) then
-		OutDamage = ((InDamage * 1.0) * (MagicAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 1.0) * MagicAttackPower / 100
 	end
 
 	return OutDamage

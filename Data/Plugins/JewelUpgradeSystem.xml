@@ -55,7 +55,10 @@
 //	RewardCat: Category of upgrade result item, if set to -1 then rewarded item is automatically set to cat/index of source item
 //	RewardIndex: Index of upgrade result item
 //	RewardLevel: Level of upgrade result item, 0-15
-//	RewardItemDurability: Durability of reward item, 0 to set automatically
+//	RewardItemDurability: Durability of the reward item
+//		~ 0: set automatically, the base durability of the item
+//		~ 1-255: specific durability
+//		~ -1: keeps the durability of the upgraded item (the trade limit of a Pentagram)
 //	ResetExcOptions: Whether or not, transfer excellent options to result item, 0/1
 //	FailPenalty: In case of failure, different kind of penalties may be applied:
 //		~ -1: No penalty
@@ -65,17 +68,21 @@
 //	RewardSetItem: Rewards ancient version of the item (if available), 0/1
 //	RewardExc: Number of new excellent options that will be added to existing ones, supports wings
 //	RewardSocket: Number of socket slots that will be added to existing ones
-//		~ -2: random count of socket slots (Pentagrams only)
-//		~ 0-5: specific number of sockets
+//		~ 0: no new slots; a Pentagram keeps its slots and the Errtels in them, an item that becomes a Pentagram gets the slots of a new Pentagram
+//		~ 1-5: number of slots added, up to the maximum
+//		~ -2: random slots of a new Pentagram (Pentagrams only), the Errtels already in it stay
 //
-//	ElementalItem (Pentagrams and Errtels only):
-//		~ 0: no Elemental attribute
+//	RewardElement (Pentagrams and Errtels only): Element of the reward item
+//		~ -2: keeps the element of the upgraded Pentagram or Errtel, random for any other item (default)
+//		~ -1: random element
+//		~ 0: no element
 //		~ 1: Fire
 //		~ 2: Water
 //		~ 3: Earth
 //		~ 4: Wind
 //		~ 5: Darkness
-//		~ -1: Random attribute
+//
+//	An Errtel upgraded to an Errtel of the same kind keeps its rank options and the option of its last rank takes RewardLevel; an Errtel of another kind gets new random options with the same number of ranks
 //
 // STRICTLY NO COMMENTS INSIDE TAGS
 -->

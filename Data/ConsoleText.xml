@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2026 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### ConsoleText ###
+//	Texts of the console window of the GameServer in the languages it offers
+//	The language is chosen in the console window (Alt+L) and saved as GameServer.ini [Console] Language
+//	The file is read at the start and when the language changes
+//
+// ### ConsoleText::Text ###
+//	en: English text, the server looks the text up by it; never change it here
+//	es: Spanish
+//	pt: Portuguese (Brazil)
+//	zh: Simplified Chinese
+//	vi: Vietnamese
+//		~ An empty attribute shows the English text
+//		~ Keep every {0}, {1}...: the server puts a value there; a translation that lacks one is not used, the window shows English
+//		~ Keep ": " (an ASCII colon and a space) where the English text has it: the window colors the text before it as a label
+//		~ One line only: an attribute cannot hold a line break
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<ConsoleText>
+	<Text en="Confirm" es="Confirmar" pt="Confirmar" zh="确认" vi="Xác nhận" />
+	<Text en="Run {0}?" es="¿Ejecutar {0}?" pt="Executar {0}?" zh="执行 {0}？" vi="Chạy {0}?" />
+	<Text en="Close" es="Cerrar" pt="Fechar" zh="关闭" vi="Đóng" />
+	<Text en="Language" es="Idioma" pt="Idioma" zh="语言" vi="Ngôn ngữ" />
+	<Text en="{0} could not be read ({1}), the window shows English" es="No se pudo leer {0} ({1}), la ventana se muestra en inglés" pt="Não foi possível ler {0} ({1}), a janela fica em inglês" zh="无法读取 {0}（{1}），窗口显示英文" vi="Không đọc được {0} ({1}), cửa sổ hiển thị tiếng Anh" />
+	<Text en="{0} is used until the server stops, it could not be saved in {1} ({2})" es="{0} se usa hasta que el servidor se detenga, no se pudo guardar en {1} ({2})" pt="{0} é usado até o servidor parar, não foi possível salvar em {1} ({2})" zh="{0} 将使用到服务器停止，无法保存到 {1}（{2}）" vi="{0} được dùng đến khi máy chủ dừng, không lưu được vào {1} ({2})" />
+	<Text en="{0} saved in {1} [Console] Language" es="{0} guardado en {1} [Console] Language" pt="{0} salvo em {1} [Console] Language" zh="{0} 已保存到 {1} [Console] Language" vi="Đã lưu {0} vào {1} [Console] Language" />
+	<Text en="Log" es="Registro" pt="Log" zh="日志" vi="Nhật ký" />
+	<Text en="switch" es="cambiar" pt="alternar" zh="切换" vi="chuyển" />
+	<Text en="jump" es="ir" pt="ir" zh="跳转" vi="nhảy" />
+	<Text en="LIVE" es="EN VIVO" pt="AO VIVO" zh="实时" vi="TRỰC TIẾP" />
+	<Text en="PAUSED" es="EN PAUSA" pt="PAUSADO" zh="已暂停" vi="TẠM DỪNG" />
+	<Text en="{0} line" es="{0} línea" pt="{0} linha" zh="{0} 行" vi="{0} dòng" />
+	<Text en="{0} lines" es="{0} líneas" pt="{0} linhas" zh="{0} 行" vi="{0} dòng" />
+	<Text en="buffer {0}" es="búfer {0}" pt="buffer {0}" zh="缓冲 {0}" vi="bộ đệm {0}" />
+	<Text en="Filter log…" es="Filtrar registro…" pt="Filtrar log…" zh="筛选日志…" vi="Lọc nhật ký…" />
+	<Text en="All" es="Todos" pt="Todos" zh="全部" vi="Tất cả" />
+	<Text en="Type: {0}" es="Tipo: {0}" pt="Tipo: {0}" zh="类型: {0}" vi="Loại: {0}" />
+	<Text en="{0} of {1} commands" es="{0} de {1} comandos" pt="{0} de {1} comandos" zh="{0} / {1} 条命令" vi="{0} / {1} lệnh" />
+	<Text en="Recent log" es="Registro reciente" pt="Log recente" zh="最近日志" vi="Nhật ký gần đây" />
+	<Text en="Search all commands…" es="Buscar en todos los comandos…" pt="Buscar em todos os comandos…" zh="搜索全部命令…" vi="Tìm trong mọi lệnh…" />
+	<Text en="About" es="Acerca de" pt="Sobre" zh="关于" vi="Giới thiệu" />
+	<Text en="next field" es="campo siguiente" pt="próximo campo" zh="下一字段" vi="ô tiếp theo" />
+	<Text en="confirm" es="confirmar" pt="confirmar" zh="确认" vi="xác nhận" />
+	<Text en="cancel" es="cancelar" pt="cancelar" zh="取消" vi="hủy" />
+	<Text en="filter" es="filtrar" pt="filtrar" zh="筛选" vi="lọc" />
+	<Text en="type" es="tipo" pt="tipo" zh="类型" vi="loại" />
+	<Text en="scroll" es="desplazar" pt="rolar" zh="滚动" vi="cuộn" />
+	<Text en="back to live" es="volver al vivo" pt="voltar ao vivo" zh="回到实时" vi="về trực tiếp" />
+	<Text en="next tab" es="pestaña siguiente" pt="próxima aba" zh="下一标签页" vi="thẻ tiếp theo" />
+	<Text en="about" es="acerca de" pt="sobre" zh="关于" vi="giới thiệu" />
+	<Text en="back to Log" es="volver a Registro" pt="voltar ao Log" zh="返回日志" vi="về Nhật ký" />
+	<Text en="select" es="elegir" pt="selecionar" zh="选择" vi="chọn" />
+	<Text en="run" es="ejecutar" pt="executar" zh="执行" vi="chạy" />
+	<Text en="search all commands" es="buscar en todos los comandos" pt="buscar em todos os comandos" zh="搜索全部命令" vi="tìm trong mọi lệnh" />
+	<Text en="click or press a key to clear" es="clic o tecla para quitar" pt="clique ou tecla para limpar" zh="点击或按任意键清除" vi="nhấp hoặc nhấn phím để xóa" />
+	<Text en="Yes" es="Sí" pt="Sim" zh="是" vi="Có" />
+	<Text en="No" es="No" pt="Não" zh="否" vi="Không" />
+	<Text en="OK" es="Aceptar" pt="OK" zh="确定" vi="OK" />
+	<Text en="The choice is saved in {0} [Console] Language" es="La elección se guarda en {0} [Console] Language" pt="A escolha é salva em {0} [Console] Language" zh="选择保存在 {0} [Console] Language" vi="Lựa chọn được lưu trong {0} [Console] Language" />
+	<Text en="Chinese needs a console font with Chinese characters: Windows Terminal and a Chinese Windows have one" es="El chino necesita una fuente de consola con caracteres chinos: Windows Terminal y un Windows en chino la tienen" pt="O chinês precisa de uma fonte de console com caracteres chineses: o Windows Terminal e um Windows em chinês têm uma" zh="中文需要含中文字符的控制台字体: Windows Terminal 和中文版 Windows 自带此字体" vi="Tiếng Trung cần phông chữ console có ký tự Trung: Windows Terminal và Windows tiếng Trung có sẵn" />
+	<Text en="dialog" es="diálogo" pt="diálogo" zh="对话框" vi="hộp thoại" />
+	<Text en="{0} character" es="{0} carácter" pt="{0} caractere" zh="{0} 个字符" vi="{0} ký tự" />
+	<Text en="{0} characters" es="{0} caracteres" pt="{0} caracteres" zh="{0} 个字符" vi="{0} ký tự" />
+	<Text en="Could not copy: the clipboard is busy" es="No se pudo copiar: el portapapeles está ocupado" pt="Não foi possível copiar: a área de transferência está ocupada" zh="无法复制: 剪贴板正忙" vi="Không sao chép được: bộ nhớ tạm đang bận" />
+	<Text en="Copied {0} to the clipboard" es="{0} copiado al portapapeles" pt="{0} copiado para a área de transferência" zh="已将 {0} 复制到剪贴板" vi="Đã sao chép {0} vào bộ nhớ tạm" />
+	<Text en="Copied {0} through the terminal (OSC 52)" es="{0} copiado a través del terminal (OSC 52)" pt="{0} copiado pelo terminal (OSC 52)" zh="已通过终端复制 {0}（OSC 52）" vi="Đã sao chép {0} qua terminal (OSC 52)" />
+	<Text en="{0} Day" es="{0} día" pt="{0} dia" zh="{0} 天" vi="{0} ngày" />
+	<Text en="{0} Days" es="{0} días" pt="{0} dias" zh="{0} 天" vi="{0} ngày" />
+	<Text en="Siege Server" es="Servidor de asedio" pt="Servidor de cerco" zh="攻城服务器" vi="Máy chủ Công Thành" />
+	<Text en="Arca War" es="Arca War" pt="Arca War" zh="阿卡战场" vi="Arca War" />
+	<Text en="Market Server" es="Servidor de mercado" pt="Servidor de mercado" zh="市场服务器" vi="Máy chủ Chợ" />
+	<Text en="BattleCore" es="BattleCore" pt="BattleCore" zh="BattleCore" vi="BattleCore" />
+	<Text en="Instance" es="Instancia" pt="Instância" zh="副本" vi="Phó bản" />
+	<Text en="Players" es="Jugadores" pt="Jogadores" zh="玩家" vi="Người chơi" />
+	<Text en="Disconnect" es="Desconectar" pt="Desconectar" zh="断开连接" vi="Ngắt kết nối" />
+	<Text en="With Connection Close" es="Cerrando la conexión" pt="Fechando a conexão" zh="关闭连接" vi="Đóng kết nối" />
+	<Text en="Without Connection Close" es="Sin cerrar la conexión" pt="Sem fechar a conexão" zh="不关闭连接" vi="Không đóng kết nối" />
+	<Text en="With Reconnect" es="Con reconexión" pt="Com reconexão" zh="并重新连接" vi="Kèm kết nối lại" />
+	<Text en="Disconnect Selected Player" es="Desconectar un jugador" pt="Desconectar um jogador" zh="断开指定玩家" vi="Ngắt kết nối người chơi" />
+	<Text en="by account or character, optional ban" es="por cuenta o personaje, con baneo opcional" pt="por conta ou personagem, banimento opcional" zh="按账号或角色，可选封禁" vi="theo tài khoản hoặc nhân vật, có thể khóa" />
+	<Text en="Send Notice to All Players" es="Enviar aviso a todos los jugadores" pt="Enviar aviso a todos os jogadores" zh="向所有玩家发送公告" vi="Gửi thông báo cho mọi người chơi" />
+	<Text en="in the middle of the screen" es="en el centro de la pantalla" pt="no centro da tela" zh="显示在屏幕中央" vi="ở giữa màn hình" />
+	<Text en="Disconnect with Message" es="Desconectar con aviso" pt="Desconectar com aviso" zh="带公告断开" vi="Ngắt kết nối kèm thông báo" />
+	<Text en="5 Minutes" es="5 minutos" pt="5 minutos" zh="5 分钟" vi="5 phút" />
+	<Text en="notice to everyone, all logged out after 5 min" es="aviso a todos, todos desconectados en 5 min" pt="aviso a todos, todos desconectados após 5 min" zh="向所有人公告，5 分钟后全部登出" vi="thông báo cho mọi người, tất cả bị đăng xuất sau 5 phút" />
+	<Text en="3 Minutes" es="3 minutos" pt="3 minutos" zh="3 分钟" vi="3 phút" />
+	<Text en="notice to everyone, all logged out after 3 min" es="aviso a todos, todos desconectados en 3 min" pt="aviso a todos, todos desconectados após 3 min" zh="向所有人公告，3 分钟后全部登出" vi="thông báo cho mọi người, tất cả bị đăng xuất sau 3 phút" />
+	<Text en="1 Minute" es="1 minuto" pt="1 minuto" zh="1 分钟" vi="1 phút" />
+	<Text en="notice to everyone, all logged out after 1 min" es="aviso a todos, todos desconectados en 1 min" pt="aviso a todos, todos desconectados após 1 min" zh="向所有人公告，1 分钟后全部登出" vi="thông báo cho mọi người, tất cả bị đăng xuất sau 1 phút" />
+	<Text en="Disconnect Off-Traders" es="Desconectar tiendas offline" pt="Desconectar lojas offline" zh="断开离线摆摊" vi="Ngắt bán hàng offline" />
+	<Text en="Disconnect Off-Levelers" es="Desconectar subida offline" pt="Desconectar upando offline" zh="断开离线挂机" vi="Ngắt treo máy offline" />
+	<Text en="Events" es="Eventos" pt="Eventos" zh="活动" vi="Sự kiện" />
+	<Text en="Reload BC" es="Recargar BC" pt="Recarregar BC" zh="重新加载 BC" vi="Tải lại BC" />
+	<Text en="Blood Castle" es="Blood Castle" pt="Blood Castle" zh="血色城堡" vi="Huyết Lâu" />
+	<Text en="Reload DS" es="Recargar DS" pt="Recarregar DS" zh="重新加载 DS" vi="Tải lại DS" />
+	<Text en="Devil Square" es="Devil Square" pt="Devil Square" zh="恶魔广场" vi="Quảng Trường Quỷ" />
+	<Text en="Reload CC" es="Recargar CC" pt="Recarregar CC" zh="重新加载 CC" vi="Tải lại CC" />
+	<Text en="Chaos Castle" es="Chaos Castle" pt="Chaos Castle" zh="赤色要塞" vi="Hỗn Nguyên Lâu" />
+	<Text en="Reload IT" es="Recargar IT" pt="Recarregar IT" zh="重新加载 IT" vi="Tải lại IT" />
+	<Text en="Illusion Temple" es="Illusion Temple" pt="Illusion Temple" zh="幻影寺院" vi="Đền Ảo Ảnh" />
+	<Text en="Castle Siege" es="Castle Siege" pt="Castle Siege" zh="攻城战" vi="Công Thành Chiến" />
+	<Text en="Reload" es="Recargar" pt="Recarregar" zh="重新加载" vi="Tải lại" />
+	<Text en="Set Owner" es="Fijar dueño" pt="Definir dono" zh="设置城主" vi="Đặt chủ thành" />
+	<Text en="Get Owner" es="Ver dueño" pt="Ver dono" zh="查看城主" vi="Xem chủ thành" />
+	<Text en="Set State" es="Fijar estado" pt="Definir estado" zh="设置状态" vi="Đặt trạng thái" />
+	<Text en="Reload Deep Event" es="Recargar Deep Event" pt="Recarregar Deep Event" zh="重新加载 Deep Event" vi="Tải lại Deep Event" />
+	<Text en="Reload CW" es="Recargar CW" pt="Recarregar CW" zh="重新加载 CW" vi="Tải lại CW" />
+	<Text en="Crywolf" es="Crywolf" pt="Crywolf" zh="狼魂要塞" vi="Crywolf" />
+	<Text en="Kanturu" es="Kanturu" pt="Kanturu" zh="坎特鲁" vi="Kanturu" />
+	<Text en="Reload Raklion" es="Recargar Raklion" pt="Recarregar Raklion" zh="重新加载 Raklion" vi="Tải lại Raklion" />
+	<Text en="Reload DG" es="Recargar DG" pt="Recarregar DG" zh="重新加载 DG" vi="Tải lại DG" />
+	<Text en="Doppelganger" es="Doppelganger" pt="Doppelganger" zh="双子天坛" vi="Doppelganger" />
+	<Text en="Reload IF" es="Recargar IF" pt="Recarregar IF" zh="重新加载 IF" vi="Tải lại IF" />
+	<Text en="Imperial Fort" es="Imperial Fort" pt="Imperial Fort" zh="帝国要塞" vi="Imperial Fort" />
+	<Text en="Reload Arca" es="Recargar Arca" pt="Recarregar Arca" zh="重新加载 Arca" vi="Tải lại Arca" />
+	<Text en="Arca Battle" es="Arca Battle" pt="Arca Battle" zh="阿卡战场" vi="Arca Battle" />
+	<Text en="Reload Acheron Guardian" es="Recargar Acheron Guardian" pt="Recarregar Acheron Guardian" zh="重新加载 Acheron Guardian" vi="Tải lại Acheron Guardian" />
+	<Text en="Reload Last Man Standing" es="Recargar Last Man Standing" pt="Recarregar Last Man Standing" zh="重新加载 Last Man Standing" vi="Tải lại Last Man Standing" />
+	<Text en="Events\LastManStandingV2.xml or LastManStanding.xml" es="Events\LastManStandingV2.xml o LastManStanding.xml" pt="Events\LastManStandingV2.xml ou LastManStanding.xml" zh="Events\LastManStandingV2.xml 或 LastManStanding.xml" vi="Events\LastManStandingV2.xml hoặc LastManStanding.xml" />
+	<Text en="Reload Ice Wind Valley" es="Recargar Ice Wind Valley" pt="Recarregar Ice Wind Valley" zh="重新加载 Ice Wind Valley" vi="Tải lại Ice Wind Valley" />
+	<Text en="Plugins\IceWindValleyV2.xml or IceWindValley.xml" es="Plugins\IceWindValleyV2.xml o IceWindValley.xml" pt="Plugins\IceWindValleyV2.xml ou IceWindValley.xml" zh="Plugins\IceWindValleyV2.xml 或 IceWindValley.xml" vi="Plugins\IceWindValleyV2.xml hoặc IceWindValley.xml" />
+	<Text en="Events V2" es="Eventos V2" pt="Eventos V2" zh="活动 V2" vi="Sự kiện V2" />
+	<Text en="LMS: open registration" es="LMS: abrir inscripción" pt="LMS: abrir inscrição" zh="LMS: 开放报名" vi="LMS: mở đăng ký" />
+	<Text en="LMS: next phase" es="LMS: fase siguiente" pt="LMS: próxima fase" zh="LMS: 下一阶段" vi="LMS: giai đoạn tiếp theo" />
+	<Text en="LMS: end / cancel" es="LMS: terminar / cancelar" pt="LMS: encerrar / cancelar" zh="LMS: 结束 / 取消" vi="LMS: kết thúc / hủy" />
+	<Text en="LMS: status" es="LMS: estado" pt="LMS: status" zh="LMS: 状态" vi="LMS: trạng thái" />
+	<Text en="IWV: open registration" es="IWV: abrir inscripción" pt="IWV: abrir inscrição" zh="IWV: 开放报名" vi="IWV: mở đăng ký" />
+	<Text en="IWV: next phase" es="IWV: fase siguiente" pt="IWV: próxima fase" zh="IWV: 下一阶段" vi="IWV: giai đoạn tiếp theo" />
+	<Text en="IWV: start siege" es="IWV: iniciar asedio" pt="IWV: iniciar cerco" zh="IWV: 开始攻城" vi="IWV: bắt đầu công thành" />
+	<Text en="IWV: end / cancel" es="IWV: terminar / cancelar" pt="IWV: encerrar / cancelar" zh="IWV: 结束 / 取消" vi="IWV: kết thúc / hủy" />
+	<Text en="IWV: status" es="IWV: estado" pt="IWV: status" zh="IWV: 状态" vi="IWV: trạng thái" />
+	<Text en="Reload ScrambleWords" es="Recargar ScrambleWords" pt="Recarregar ScrambleWords" zh="重新加载 ScrambleWords" vi="Tải lại ScrambleWords" />
+	<Text en="Events\ScrambleWords.xml" es="Events\ScrambleWords.xml" pt="Events\ScrambleWords.xml" zh="Events\ScrambleWords.xml" vi="Events\ScrambleWords.xml" />
+	<Text en="Reload Boss Battle Together" es="Recargar Boss Battle Together" pt="Recarregar Boss Battle Together" zh="重新加载 Boss Battle Together" vi="Tải lại Boss Battle Together" />
+	<Text en="Data" es="Datos" pt="Dados" zh="数据" vi="Dữ liệu" />
+	<Text en="Reload Main Data" es="Recargar datos principales" pt="Recarregar dados principais" zh="重新加载主要数据" vi="Tải lại dữ liệu chính" />
+	<Text en="VIP Settings" es="Ajustes VIP" pt="Configurações VIP" zh="VIP 设置" vi="Cài đặt VIP" />
+	<Text en="VIP file from the server config" es="archivo VIP de la configuración del servidor" pt="arquivo VIP da configuração do servidor" zh="服务器配置中的 VIP 文件" vi="tệp VIP trong cấu hình máy chủ" />
+	<Text en="Items" es="Objetos" pt="Itens" zh="物品" vi="Vật phẩm" />
+	<Text en="Items\ItemList.xml + 15 more" es="Items\ItemList.xml y 15 más" pt="Items\ItemList.xml e mais 15" zh="Items\ItemList.xml 等 16 个文件" vi="Items\ItemList.xml và 15 tệp khác" />
+	<Text en="Skills" es="Habilidades" pt="Habilidades" zh="技能" vi="Kỹ năng" />
+	<Text en="SkillList.xml, SkillAttackSpeed.xml, BeAttackHitLimit.xml" es="SkillList.xml, SkillAttackSpeed.xml, BeAttackHitLimit.xml" pt="SkillList.xml, SkillAttackSpeed.xml, BeAttackHitLimit.xml" zh="SkillList.xml, SkillAttackSpeed.xml, BeAttackHitLimit.xml" vi="SkillList.xml, SkillAttackSpeed.xml, BeAttackHitLimit.xml" />
+	<Text en="Warps" es="Teletransportes" pt="Teletransportes" zh="传送" vi="Dịch chuyển" />
+	<Text en="MoveReq.xml, MoveLevel.xml, GateSettings.xml" es="MoveReq.xml, MoveLevel.xml, GateSettings.xml" pt="MoveReq.xml, MoveLevel.xml, GateSettings.xml" zh="MoveReq.xml, MoveLevel.xml, GateSettings.xml" vi="MoveReq.xml, MoveLevel.xml, GateSettings.xml" />
+	<Text en="Item Bags (XML only)" es="Item Bags (solo XML)" pt="Item Bags (só XML)" zh="物品包（仅 XML）" vi="Túi vật phẩm (chỉ XML)" />
+	<Text en="all item bags" es="todas las item bags" pt="todas as item bags" zh="全部物品包" vi="mọi túi vật phẩm" />
+	<Text en="Event Manager" es="Gestor de eventos" pt="Gerenciador de eventos" zh="活动管理器" vi="Quản lý sự kiện" />
+	<Text en="Events\InvasionManager.xml" es="Events\InvasionManager.xml" pt="Events\InvasionManager.xml" zh="Events\InvasionManager.xml" vi="Events\InvasionManager.xml" />
+	<Text en="Quests" es="Misiones" pt="Missões" zh="任务" vi="Nhiệm vụ" />
+	<Text en="ClassQuest.xml" es="ClassQuest.xml" pt="ClassQuest.xml" zh="ClassQuest.xml" vi="ClassQuest.xml" />
+	<Text en="Monsters" es="Monstruos" pt="Monstros" zh="怪物" vi="Quái vật" />
+	<Text en="all monsters, LastManStanding.xml" es="todos los monstruos, LastManStanding.xml" pt="todos os monstros, LastManStanding.xml" zh="全部怪物，LastManStanding.xml" vi="mọi quái vật, LastManStanding.xml" />
+	<Text en="Cash Shop" es="Cash Shop" pt="Cash Shop" zh="商城" vi="Cash Shop" />
+	<Text en="cash shop options" es="opciones del cash shop" pt="opções do cash shop" zh="商城选项" vi="tùy chọn cash shop" />
+	<Text en="VIP Shop" es="VIP Shop" pt="VIP Shop" zh="VIP 商店" vi="VIP Shop" />
+	<Text en="Plugins\VipShop.xml" es="Plugins\VipShop.xml" pt="Plugins\VipShop.xml" zh="Plugins\VipShop.xml" vi="Plugins\VipShop.xml" />
+	<Text en="Quest Chain" es="Cadena de misiones" pt="Cadeia de missões" zh="任务链" vi="Chuỗi nhiệm vụ" />
+	<Text en="Plugins\QuestChain.xml" es="Plugins\QuestChain.xml" pt="Plugins\QuestChain.xml" zh="Plugins\QuestChain.xml" vi="Plugins\QuestChain.xml" />
+	<Text en="Reward Center" es="Centro de recompensas" pt="Central de recompensas" zh="奖励中心" vi="Trung tâm phần thưởng" />
+	<Text en="Plugins\RewardCenter.xml" es="Plugins\RewardCenter.xml" pt="Plugins\RewardCenter.xml" zh="Plugins\RewardCenter.xml" vi="Plugins\RewardCenter.xml" />
+	<Text en="Item Drop (General)" es="Drop de objetos (general)" pt="Drop de itens (geral)" zh="物品掉落（通用）" vi="Rơi vật phẩm (chung)" />
+	<Text en="item drop control" es="control del drop de objetos" pt="controle do drop de itens" zh="物品掉落控制" vi="kiểm soát rơi vật phẩm" />
+	<Text en="Item Drop (Limited)" es="Drop de objetos (limitado)" pt="Drop de itens (limitado)" zh="物品掉落（限量）" vi="Rơi vật phẩm (giới hạn)" />
+	<Text en="ItemDrop_Realm.xml, ItemDrop_Character.xml" es="ItemDrop_Realm.xml, ItemDrop_Character.xml" pt="ItemDrop_Realm.xml, ItemDrop_Character.xml" zh="ItemDrop_Realm.xml, ItemDrop_Character.xml" vi="ItemDrop_Realm.xml, ItemDrop_Character.xml" />
+	<Text en="Shops (Incl. Ruud)" es="Tiendas (incl. Ruud)" pt="Lojas (incl. Ruud)" zh="商店（含 Ruud）" vi="Cửa hàng (gồm Ruud)" />
+	<Text en="ShopList.xml, RuudShop.xml" es="ShopList.xml, RuudShop.xml" pt="ShopList.xml, RuudShop.xml" zh="ShopList.xml, RuudShop.xml" vi="ShopList.xml, RuudShop.xml" />
+	<Text en="Reload System Data" es="Recargar datos del sistema" pt="Recarregar dados do sistema" zh="重新加载系统数据" vi="Tải lại dữ liệu hệ thống" />
+	<Text en="language files and console labels" es="archivos de idioma y textos de la consola" pt="arquivos de idioma e textos do console" zh="语言文件和控制台文字" vi="tệp ngôn ngữ và chữ của console" />
+	<Text en="MapServer" es="MapServer" pt="MapServer" zh="MapServer" vi="MapServer" />
+	<Text en="map server file from the server config" es="archivo de map server de la configuración del servidor" pt="arquivo de map server da configuração do servidor" zh="服务器配置中的地图服务器文件" vi="tệp map server trong cấu hình máy chủ" />
+	<Text en="CheckSum" es="CheckSum" pt="CheckSum" zh="校验和" vi="CheckSum" />
+	<Text en="checksum file" es="archivo de checksum" pt="arquivo de checksum" zh="校验和文件" vi="tệp checksum" />
+	<Text en="Anti Swear" es="Filtro de insultos" pt="Filtro de palavrões" zh="敏感词过滤" vi="Lọc từ cấm" />
+	<Text en="ProhibitedSymbols.xml, ProhibitedWords.xml" es="ProhibitedSymbols.xml, ProhibitedWords.xml" pt="ProhibitedSymbols.xml, ProhibitedWords.xml" zh="ProhibitedSymbols.xml, ProhibitedWords.xml" vi="ProhibitedSymbols.xml, ProhibitedWords.xml" />
+	<Text en="Reload Misc Data" es="Recargar datos varios" pt="Recarregar dados diversos" zh="重新加载其他数据" vi="Tải lại dữ liệu khác" />
+	<Text en="Exp Manager" es="Gestor de experiencia" pt="Gerenciador de experiência" zh="经验管理器" vi="Quản lý kinh nghiệm" />
+	<Text en="ExpSystem.xml" es="ExpSystem.xml" pt="ExpSystem.xml" zh="ExpSystem.xml" vi="ExpSystem.xml" />
+	<Text en="MapAttribute" es="MapAttribute" pt="MapAttribute" zh="地图属性" vi="MapAttribute" />
+	<Text en="Map\MapAttribute.xml" es="Map\MapAttribute.xml" pt="Map\MapAttribute.xml" zh="Map\MapAttribute.xml" vi="Map\MapAttribute.xml" />
+	<Text en="Commands" es="Comandos" pt="Comandos" zh="命令" vi="Lệnh" />
+	<Text en="command list" es="lista de comandos" pt="lista de comandos" zh="命令列表" vi="danh sách lệnh" />
+	<Text en="News System" es="Sistema de noticias" pt="Sistema de notícias" zh="新闻系统" vi="Hệ thống tin tức" />
+	<Text en="NewsSystem.xml" es="NewsSystem.xml" pt="NewsSystem.xml" zh="NewsSystem.xml" vi="NewsSystem.xml" />
+	<Text en="Bots (includes monsters reload)" es="Bots (también recarga los monstruos)" pt="Bots (também recarrega os monstros)" zh="机器人（同时重新加载怪物）" vi="Bot (tải lại cả quái vật)" />
+	<Text en="all monsters" es="todos los monstruos" pt="todos os monstros" zh="全部怪物" vi="mọi quái vật" />
+	<Text en="Common Data Reload" es="Recargar datos comunes" pt="Recarregar dados comuns" zh="重新加载通用数据" vi="Tải lại dữ liệu chung" />
+	<Text en="all server settings" es="todos los ajustes del servidor" pt="todas as configurações do servidor" zh="全部服务器设置" vi="mọi cài đặt máy chủ" />
+	<Text en="Reload Mini Games" es="Recargar minijuegos" pt="Recarregar minijogos" zh="重新加载小游戏" vi="Tải lại trò chơi nhỏ" />
+	<Text en="Mu Rummy" es="Mu Rummy" pt="Mu Rummy" zh="Mu Rummy" vi="Mu Rummy" />
+	<Text en="MiniGames\MuRummy.ini" es="MiniGames\MuRummy.ini" pt="MiniGames\MuRummy.ini" zh="MiniGames\MuRummy.ini" vi="MiniGames\MuRummy.ini" />
+	<Text en="Bomb Game" es="Bomb Game" pt="Bomb Game" zh="炸弹游戏" vi="Bomb Game" />
+	<Text en="MiniGames\BombGame.xml" es="MiniGames\BombGame.xml" pt="MiniGames\BombGame.xml" zh="MiniGames\BombGame.xml" vi="MiniGames\BombGame.xml" />
+	<Text en="Jewel Bingo" es="Jewel Bingo" pt="Jewel Bingo" zh="宝石宾果" vi="Jewel Bingo" />
+	<Text en="MiniGames\JewelBingo.ini" es="MiniGames\JewelBingo.ini" pt="MiniGames\JewelBingo.ini" zh="MiniGames\JewelBingo.ini" vi="MiniGames\JewelBingo.ini" />
+	<Text en="Numeric BaseBall" es="Numeric BaseBall" pt="Numeric BaseBall" zh="数字棒球" vi="Numeric BaseBall" />
+	<Text en="MiniGames\NumericBaseBall.ini" es="MiniGames\NumericBaseBall.ini" pt="MiniGames\NumericBaseBall.ini" zh="MiniGames\NumericBaseBall.ini" vi="MiniGames\NumericBaseBall.ini" />
+	<Text en="Play Time" es="Tiempo de juego" pt="Tempo de jogo" zh="在线时长" vi="Thời gian chơi" />
+	<Text en="Events\PlayTime.xml" es="Events\PlayTime.xml" pt="Events\PlayTime.xml" zh="Events\PlayTime.xml" vi="Events\PlayTime.xml" />
+	<Text en="Blessing Box" es="Blessing Box" pt="Blessing Box" zh="祝福宝箱" vi="Blessing Box" />
+	<Text en="Events\BlessingBox.xml" es="Events\BlessingBox.xml" pt="Events\BlessingBox.xml" zh="Events\BlessingBox.xml" vi="Events\BlessingBox.xml" />
+	<Text en="Lua" es="Lua" pt="Lua" zh="Lua" vi="Lua" />
+	<Text en="Reload Scripts" es="Recargar scripts" pt="Recarregar scripts" zh="重新加载脚本" vi="Tải lại script" />
+	<Text en="every Lua context" es="todos los contextos de Lua" pt="todos os contextos de Lua" zh="全部 Lua 上下文" vi="mọi ngữ cảnh Lua" />
+	<Text en="port {0}" es="puerto {0}" pt="porta {0}" zh="端口 {0}" vi="cổng {0}" />
+	<Text en="code {0}" es="código {0}" pt="código {0}" zh="代码 {0}" vi="mã {0}" />
+	<Text en="lang {0}" es="idioma {0}" pt="idioma {0}" zh="语言 {0}" vi="ngôn ngữ {0}" />
+	<Text en="Initializing…" es="Iniciando…" pt="Iniciando…" zh="正在初始化…" vi="Đang khởi tạo…" />
+	<Text en="Local Time" es="Hora local" pt="Hora local" zh="本地时间" vi="Giờ địa phương" />
+	<Text en="Players: (C/L/M)" es="Jugadores: (C/L/M)" pt="Jogadores: (C/L/M)" zh="玩家: (C/L/M)" vi="Người chơi: (C/L/M)" />
+	<Text en="Login Queue:" es="Cola de acceso:" pt="Fila de login:" zh="登录队列:" vi="Hàng đợi đăng nhập:" />
+	<Text en="Monsters: (A/L/M)" es="Monstruos: (A/L/M)" pt="Monstros: (A/L/M)" zh="怪物: (A/L/M)" vi="Quái vật: (A/L/M)" />
+	<Text en="Items:" es="Objetos:" pt="Itens:" zh="物品:" vi="Vật phẩm:" />
+	<Text en="Off-Traders:" es="Tiendas offline:" pt="Lojas offline:" zh="离线摆摊:" vi="Bán hàng offline:" />
+	<Text en="Off-Levelers:" es="Subida offline:" pt="Upando offline:" zh="离线挂机:" vi="Treo máy offline:" />
+	<Text en="UpTime:" es="Tiempo activo:" pt="Tempo ativo:" zh="运行时间:" vi="Thời gian chạy:" />
+	<Text en="License expires on: {0}" es="La licencia vence el: {0}" pt="A licença vence em: {0}" zh="许可证到期: {0}" vi="Giấy phép hết hạn: {0}" />
+	<Text en="Version expires on: {0}" es="La versión vence el: {0}" pt="A versão vence em: {0}" zh="版本到期: {0}" vi="Phiên bản hết hạn: {0}" />
+	<Text en="For more visit: {0}" es="Más información en: {0}" pt="Saiba mais em: {0}" zh="更多信息请访问: {0}" vi="Xem thêm tại: {0}" />
+	<Text en="Do you want to close {0}?" es="¿Quieres cerrar {0}?" pt="Deseja fechar {0}?" zh="要关闭 {0} 吗？" vi="Bạn muốn đóng {0}?" />
+	<Text en="Players are already connected to {0}" es="Ya hay jugadores conectados a {0}" pt="Já há jogadores conectados ao {0}" zh="已有玩家连接到 {0}" vi="Đã có người chơi kết nối vào {0}" />
+	<Text en="Please disconnect all players first" es="Primero desconecta a todos los jugadores" pt="Primeiro desconecte todos os jogadores" zh="请先断开所有玩家" vi="Hãy ngắt kết nối mọi người chơi trước" />
+	<Text en="{0} player online" es="{0} jugador en línea" pt="{0} jogador online" zh="{0} 名玩家在线" vi="{0} người chơi trực tuyến" />
+	<Text en="{0} players online" es="{0} jugadores en línea" pt="{0} jogadores online" zh="{0} 名玩家在线" vi="{0} người chơi trực tuyến" />
+	<Text en="{0} in the login queue" es="{0} en la cola de acceso" pt="{0} na fila de login" zh="登录队列中 {0} 人" vi="{0} trong hàng đợi đăng nhập" />
+	<Text en="This cannot be undone." es="No se puede deshacer." pt="Não é possível desfazer." zh="此操作无法撤销。" vi="Không thể hoàn tác." />
+	<Text en="{0} right now" es="{0} en este momento" pt="{0} neste momento" zh="当前 {0}" vi="{0} lúc này" />
+	<Text en="Disconnect Player" es="Desconectar jugador" pt="Desconectar jogador" zh="断开玩家" vi="Ngắt kết nối người chơi" />
+	<Text en="Ban" es="Banear" pt="Banir" zh="封禁" vi="Khóa" />
+	<Text en="Enter account/character name:" es="Nombre de cuenta o personaje:" pt="Nome da conta ou personagem:" zh="输入账号/角色名:" vi="Nhập tên tài khoản/nhân vật:" />
+	<Text en="account or character, by the button you press" es="cuenta o personaje, según el botón que pulses" pt="conta ou personagem, conforme o botão que você pressionar" zh="账号或角色，取决于所按按钮" vi="tài khoản hoặc nhân vật, theo nút bạn nhấn" />
+	<Text en="Account" es="Cuenta" pt="Conta" zh="账号" vi="Tài khoản" />
+	<Text en="Character" es="Personaje" pt="Personagem" zh="角色" vi="Nhân vật" />
+	<Text en="Cancel" es="Cancelar" pt="Cancelar" zh="取消" vi="Hủy" />
+	<Text en="Enter the notice:" es="Escriba el aviso:" pt="Digite o aviso:" zh="输入公告:" vi="Nhập thông báo:" />
+	<Text en="Every player sees it in the middle of the screen, up to {0} characters" es="Todos los jugadores lo ven en el centro de la pantalla, hasta {0} caracteres" pt="Todos os jogadores o veem no centro da tela, até {0} caracteres" zh="所有玩家都会在屏幕中央看到它, 最多 {0} 个字符" vi="Mọi người chơi thấy nó ở giữa màn hình, tối đa {0} ký tự" />
+	<Text en="Send" es="Enviar" pt="Enviar" zh="发送" vi="Gửi" />
+	<Text en="An error occurred during the authorization" es="Se produjo un error durante la autorización" pt="Ocorreu um erro durante a autorização" zh="授权过程中发生错误" vi="Đã xảy ra lỗi khi xác thực" />
+	<Text en="Check the documentation or contact {0} Support" es="Consulta la documentación o contacta con el soporte de {0}" pt="Consulte a documentação ou contate o suporte da {0}" zh="请查阅文档或联系 {0} 支持" vi="Xem tài liệu hoặc liên hệ hỗ trợ {0}" />
+	<Text en="Error Code" es="Código de error" pt="Código do erro" zh="错误代码" vi="Mã lỗi" />
+	<Text en="Error Info" es="Información del error" pt="Informação do erro" zh="错误信息" vi="Thông tin lỗi" />
+	<Text en="Details" es="Detalles" pt="Detalhes" zh="详情" vi="Chi tiết" />
+	<Text en="Exit" es="Salir" pt="Sair" zh="退出" vi="Thoát" />
+	<Text en="[- {1} SERVER {0} -]" es="[- SERVIDOR {1} {0} -]" pt="[- SERVIDOR {1} {0} -]" zh="[- {1} 服务器 {0} -]" vi="[- MÁY CHỦ {1} {0} -]" />
+	<Text en="]+[ CASTLE SIEGE ONGOING ]+[" es="]+[ CASTLE SIEGE EN CURSO ]+[" pt="]+[ CASTLE SIEGE EM ANDAMENTO ]+[" zh="]+[ 攻城战进行中 ]+[" vi="]+[ ĐANG CÔNG THÀNH CHIẾN ]+[" />
+	<Text en="]+[ CRYWOLF ONGOING ]+[" es="]+[ CRYWOLF EN CURSO ]+[" pt="]+[ CRYWOLF EM ANDAMENTO ]+[" zh="]+[ 狼魂要塞进行中 ]+[" vi="]+[ ĐANG DIỄN RA CRYWOLF ]+[" />
+	<Text en="[- ERROR -]" es="[- ERROR -]" pt="[- ERRO -]" zh="[- 错误 -]" vi="[- LỖI -]" />
+	<Text en="JoinServer - Disconnected" es="JoinServer - Desconectado" pt="JoinServer - Desconectado" zh="JoinServer - 已断开" vi="JoinServer - Mất kết nối" />
+	<Text en="DataServer - Disconnected" es="DataServer - Desconectado" pt="DataServer - Desconectado" zh="DataServer - 已断开" vi="DataServer - Mất kết nối" />
+	<Text en="ExDataServer - Disconnected" es="ExDataServer - Desconectado" pt="ExDataServer - Desconectado" zh="ExDataServer - 已断开" vi="ExDataServer - Mất kết nối" />
+	<Text en="AuthServer - Disconnected" es="AuthServer - Desconectado" pt="AuthServer - Desconectado" zh="AuthServer - 已断开" vi="AuthServer - Mất kết nối" />
+</ConsoleText>

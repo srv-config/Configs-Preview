@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2026 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == Modify if you know what you do only!
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ Used when AntiHack.ini BeAttackHitLimitMode is 1 (log) or 2 (refuse)
+//~~ The hits of area skills (BeAttack) a skill not listed here sends are logged or refused, the client sends none for it
+//~~ The limits follow what the clients of Season 21 Part 2-3, Season 22 Part 1-1 and Season 22 Part 1-3 send, they send the same
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// ### BeAttackHitLimit ###
+//	LagMarginMs: How much longer than LifeTimeMs the hits of a cast may still arrive, for the network delay, milliseconds
+//
+// ### BeAttackHitLimit::Skill ###
+//	Index: Skill index, see SkillList.xml; its Strengthener, Mastery and Enhancement skills (Brand) use the same entry
+//	Name: Name of skill, information only
+//	Rule: Where the limits come from:
+//		~ 0: Limit and PacketLimit of the entry
+//		~ 1: The values the server sends with the skill, Limit, PacketLimit and LifeTimeMs are not used; Magic Arrow, Plasma Ball and Dark Plasma only
+//		~ 2: The targets the server sends with the skill: a target may be hit as often as it is listed, Limit and PacketLimit are not used; Sacred Impact only
+//	Limit: How many times one cast may hit the same target, 0 does not check it
+//	PacketLimit: How many hit lists one cast may send, whatever their targets, 0 does not check it
+//	LifeTimeMs: Time from the cast to the last hit of its effects, milliseconds
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//~~ The effects of several casts of one skill may be alive at once, their limits add up
+//~~ Lightning Storm hits the whole area around the point of its hit list, the point has to be within one tile of where a cast aimed
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+<BeAttackHitLimit LagMarginMs="1000">
+	<Skill Index="5" Name="Flame" Rule="0" Limit="3" PacketLimit="3" LifeTimeMs="2300" />
+	<Skill Index="8" Name="Twister" Rule="0" Limit="5" PacketLimit="5" LifeTimeMs="3400" />
+	<Skill Index="9" Name="Evil Spirit" Rule="0" Limit="16" PacketLimit="16" LifeTimeMs="2600" />
+	<Skill Index="10" Name="Hellfire" Rule="0" Limit="1" PacketLimit="1" LifeTimeMs="700" />
+	<Skill Index="12" Name="Aqua Beam" Rule="0" Limit="3" PacketLimit="4" LifeTimeMs="700" />
+	<Skill Index="13" Name="Cometfall" Rule="0" Limit="2" PacketLimit="2" LifeTimeMs="1900" />
+	<Skill Index="14" Name="Inferno" Rule="0" Limit="1" PacketLimit="1" LifeTimeMs="700" />
+	<Skill Index="24" Name="Triple Shot" Rule="0" Limit="8" PacketLimit="8" LifeTimeMs="2300" />
+	<Skill Index="55" Name="Fire Slash" Rule="0" Limit="1" PacketLimit="1" LifeTimeMs="2000" />
+	<Skill Index="78" Name="Fire Scream" Rule="0" Limit="20" PacketLimit="60" LifeTimeMs="1500" />
+	<Skill Index="283" Name="Magic Arrow" Rule="1" Limit="0" PacketLimit="0" LifeTimeMs="0" />
+	<Skill Index="284" Name="Plasma Ball" Rule="1" Limit="0" PacketLimit="0" LifeTimeMs="0" />
+	<Skill Index="285" Name="Lightning Storm" Rule="0" Limit="0" PacketLimit="1" LifeTimeMs="2500" />
+	<Skill Index="292" Name="Sword Inertia" Rule="0" Limit="3" PacketLimit="6" LifeTimeMs="4000" />
+	<Skill Index="2001" Name="Dark Plasma" Rule="1" Limit="0" PacketLimit="0" LifeTimeMs="0" />
+	<Skill Index="2068" Name="Lightning Storm of Gale" Rule="0" Limit="0" PacketLimit="1" LifeTimeMs="2500" />
+	<Skill Index="2107" Name="Sacred Impact" Rule="2" Limit="0" PacketLimit="0" LifeTimeMs="4000" />
+	<Skill Index="2109" Name="Sacred Impact of Gale" Rule="2" Limit="0" PacketLimit="0" LifeTimeMs="4000" />
+</BeAttackHitLimit>

@@ -154,7 +154,7 @@ function Oversting(oPlayer, oTarget, InDamage, SkillTreeBonus)
 		RageAttackPower = Formula.GetValue(FORMULA_TYPE_CHARACTER, 64, Agility)
 	end
 
-	local OutDamage = (InDamage * 1.0) * (RageAttackPower + SkillTreeBonus) / 100.0
+	local OutDamage = InDamage * (RageAttackPower + SkillTreeBonus) / 100.0
 
 	return OutDamage
 end
@@ -362,7 +362,7 @@ function OverstingStrengthener(oPlayer, oTarget, InDamage, SkillTreeBonus)
 		RageAttackPower = Formula.GetValue(FORMULA_TYPE_CHARACTER, 64, Agility)
 	end
 
-	local OutDamage = (InDamage * 1.0) * (RageAttackPower + SkillTreeBonus) / 100.0
+	local OutDamage = InDamage * (RageAttackPower + SkillTreeBonus) / 100.0
 
 	return OutDamage
 end
@@ -450,7 +450,7 @@ function OverstingEnhancementSkill(oPlayer, oTarget, InDamage, SkillTreeBonus)
 		RageAttackPower = Formula.GetValue(FORMULA_TYPE_CHARACTER, 64, Agility)
 	end
 
-	local OutDamage = (InDamage * 1.0) * (RageAttackPower + SkillTreeBonus) / 100.0
+	local OutDamage = InDamage * (RageAttackPower + SkillTreeBonus) / 100.0
 
 	return OutDamage
 end
@@ -480,7 +480,7 @@ function OverstingOfSaturation(oPlayer, oTarget, InDamage, SkillTreeBonus)
 		RageAttackPower = Formula.GetValue(FORMULA_TYPE_CHARACTER, 64, Agility)
 	end
 
-	local OutDamage = (InDamage * 1.0) * (RageAttackPower + SkillTreeBonus) / 100.0
+	local OutDamage = InDamage * (RageAttackPower + SkillTreeBonus) / 100.0
 
 	return OutDamage
 end

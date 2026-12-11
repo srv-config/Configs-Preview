@@ -65,17 +65,17 @@ function KnightDamageCalc(Strength, Dexterity, Vitality, Energy, IsSpecialBuff)
 	return AttackDamageMinLeft, AttackDamageMinRight, AttackDamageMaxLeft, AttackDamageMaxRight
 end
 
--- Character Damage without bow - Fist Fighting - (Fairy Elf, Muse Elf, High Elf)
+-- Character Damage without bow - Fist Fighting - (Fairy Elf, Muse Elf, High Elf), the same as with a bow, as the client shows it
 function ElfWithoutBowDamageCalc(Strength, Dexterity, Vitality, Energy)
 	local AttackDamageMinLeft = 0
 	local AttackDamageMaxLeft = 0
 	local AttackDamageMinRight = 0
 	local AttackDamageMaxRight = 0
 	
-	AttackDamageMinLeft = (Dexterity + Strength) / 7 -- Minimum Left Hand Damage
-	AttackDamageMinRight = (Dexterity + Strength) / 7 -- Minimum Right Hand Damage
-	AttackDamageMaxLeft = (Dexterity + Strength) / 4 -- Maximum Left Hand Damage
-	AttackDamageMaxRight = (Dexterity + Strength) / 4 -- Maximum Right Hand Damage
+	AttackDamageMinLeft = Strength / 14 + Dexterity / 7 -- Minimum Left Hand Damage
+	AttackDamageMinRight = Strength / 14 + Dexterity / 7 -- Minimum Right Hand Damage
+	AttackDamageMaxLeft = Strength / 8 + Dexterity / 4 -- Maximum Left Hand Damage
+	AttackDamageMaxRight = Strength / 8 + Dexterity / 4 -- Maximum Right Hand Damage
 	
 	return AttackDamageMinLeft, AttackDamageMinRight, AttackDamageMaxLeft, AttackDamageMaxRight
 end
@@ -117,10 +117,10 @@ function LordDamageCalc(Strength, Dexterity, Vitality, Energy, Command)
 	local AttackDamageMinRight = 0
 	local AttackDamageMaxRight = 0
 	
-	AttackDamageMinLeft = Strength / 7 + Energy / 14 + Command / 7 -- Minimum Left Hand Damage
-	AttackDamageMinRight = Strength / 7 + Energy / 14 + Command / 7 -- Minimum Right Hand Damage
-	AttackDamageMaxLeft = Strength / 5 + Energy / 10 + Command / 5 -- Maximum Left Hand Damage
-	AttackDamageMaxRight = Strength / 5 + Energy / 10 + Command / 5 -- Maximum Right Hand Damage
+	AttackDamageMinLeft = Strength / 6 + Energy / 14 + Command / 7 -- Minimum Left Hand Damage
+	AttackDamageMinRight = Strength / 6 + Energy / 14 + Command / 7 -- Minimum Right Hand Damage
+	AttackDamageMaxLeft = Strength / 4 + Energy / 10 + Command / 5 -- Maximum Left Hand Damage
+	AttackDamageMaxRight = Strength / 4 + Energy / 10 + Command / 5 -- Maximum Right Hand Damage
 	
 	return AttackDamageMinLeft, AttackDamageMinRight, AttackDamageMaxLeft, AttackDamageMaxRight
 end
@@ -629,7 +629,7 @@ function CalcDefense(Class, Strength, Dexterity, IsSpecialBuff)
 			Defense = Dexterity / 3
 		end
 	elseif(Class == CLASS_ELF) then
-		Defense = Dexterity / 10
+		Defense = Dexterity / 9
 	elseif(Class == CLASS_GLADIATOR) then
 		Defense = Dexterity / 4
 	elseif(Class == CLASS_DARKLORD) then
@@ -643,7 +643,7 @@ function CalcDefense(Class, Strength, Dexterity, IsSpecialBuff)
 	elseif(Class == CLASS_RUNEWIZARD) then
 		Defense = Dexterity / 5
 	elseif(Class == CLASS_SLAYER) then
-		Defense = Dexterity / 5
+		Defense = Dexterity / 10
 	elseif(Class == CLASS_GUNCRUSHER) then
 		if (IsSpecialBuff == 1) then -- Fixed Fire
 			Defense = Dexterity / 8
@@ -1150,6 +1150,174 @@ function ExtraDamageAttack(Type, Class, TargetType, TargetClass, InExtraDamage, 
 	end
 
 	return OutDamage
+end
+
+-- Extra Damage Attack Success Rate - PvM: the attack rate of the 5th skill tree extra hit (Nuke, Bolt, Wide Area); the bonuses of the attack success rate add to it
+function ExtraAttackRateCalc_PvM(Class, Strength, Dexterity, Vitality, Energy, Command, NormalLevel, MasterLevel)
+	local AttackSuccessRate = 0
+	local TotalLevel = NormalLevel + MasterLevel
+	
+	if(Class == CLASS_WIZARD) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_KNIGHT) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_ELF) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_GLADIATOR) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_DARKLORD) then
+		AttackSuccessRate = TotalLevel * 5 + (Dexterity * 2) / 3 + Strength / 4 + Command / 15
+	elseif(Class == CLASS_SUMMONER) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_RAGEFIGHTER) then
+		AttackSuccessRate = TotalLevel * 3 + Dexterity * 1.25 + Strength / 6
+	elseif(Class == CLASS_GROWLANCER) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.25 + Strength / 4
+	elseif(Class == CLASS_RUNEWIZARD) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_SLAYER) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_GUNCRUSHER) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_LIGHTWIZARD) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_LEMURIAMAGE) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 2
+	elseif(Class == CLASS_ILLUSIONKNIGHT) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_ALCHEMIST) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	elseif(Class == CLASS_CRUSADER) then
+		AttackSuccessRate = TotalLevel * 5 + Dexterity * 1.5 + Strength / 4
+	end
+	
+	return AttackSuccessRate
+end
+
+-- Extra Damage Defense Success Rate - PvM: the chance to avoid the extra hit, apart from Extra Defense, which lowers the damage of a landed one; the bonuses of the defense success rate add to it
+function ExtraDefenseRateCalc_PvM(Class, Strength, Dexterity, Vitality, Energy, NormalLevel, MasterLevel)
+	local DefenseSuccessRate = 0
+	local TotalLevel = NormalLevel + MasterLevel
+	
+	if(Class == CLASS_WIZARD) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_KNIGHT) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_ELF) then
+		DefenseSuccessRate = Dexterity / 4
+	elseif(Class == CLASS_GLADIATOR) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_DARKLORD) then
+		DefenseSuccessRate = Dexterity / 7
+	elseif(Class == CLASS_SUMMONER) then
+		DefenseSuccessRate = Dexterity / 4
+	elseif(Class == CLASS_RAGEFIGHTER) then
+		DefenseSuccessRate = Dexterity / 10
+	elseif(Class == CLASS_GROWLANCER) then
+		DefenseSuccessRate = Dexterity / 4
+	elseif(Class == CLASS_RUNEWIZARD) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_SLAYER) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_GUNCRUSHER) then
+		DefenseSuccessRate = Dexterity / 4
+	elseif(Class == CLASS_LIGHTWIZARD) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_LEMURIAMAGE) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_ILLUSIONKNIGHT) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_ALCHEMIST) then
+		DefenseSuccessRate = Dexterity / 3
+	elseif(Class == CLASS_CRUSADER) then
+		DefenseSuccessRate = Dexterity / 3
+	end
+	
+	return DefenseSuccessRate
+end
+
+-- Extra Damage Attack Success Rate - PvP: the attack rate of the 5th skill tree extra hit against players; the bonuses of the PvP attack success rate add to it
+function ExtraAttackRateCalc_PvP(Class, Strength, Dexterity, Vitality, Energy, Command, NormalLevel, MasterLevel)
+	local AttackRate = 0
+	local TotalLevel = NormalLevel + MasterLevel
+	
+	if(Class == CLASS_WIZARD) then
+		AttackRate = Dexterity * 4 + 3 * TotalLevel
+	elseif(Class == CLASS_KNIGHT) then
+		AttackRate = Dexterity * 4.5 + 3 * TotalLevel
+	elseif(Class == CLASS_ELF) then
+		AttackRate = Dexterity * 0.6 + 3 * TotalLevel
+	elseif(Class == CLASS_GLADIATOR) then
+		AttackRate = Dexterity * 3.5 + 3 * TotalLevel
+	elseif(Class == CLASS_DARKLORD) then
+		AttackRate = Dexterity * 4 + 3 * TotalLevel
+	elseif(Class == CLASS_SUMMONER) then
+		AttackRate = Dexterity * 3.5 + 3 * TotalLevel
+	elseif(Class == CLASS_RAGEFIGHTER) then
+		AttackRate = Dexterity * 3.6 + 2.6 * TotalLevel
+	elseif(Class == CLASS_GROWLANCER) then
+		AttackRate = Dexterity * 2.5 + 3 * TotalLevel
+	elseif(Class == CLASS_RUNEWIZARD) then
+		AttackRate = Dexterity * 4 + 3 * TotalLevel
+	elseif(Class == CLASS_SLAYER) then
+		AttackRate = Dexterity * 2.5 + 3 * TotalLevel
+	elseif(Class == CLASS_GUNCRUSHER) then
+		AttackRate = Dexterity * 3.0 + 3 * TotalLevel
+	elseif(Class == CLASS_LIGHTWIZARD) then
+		AttackRate = Dexterity * 4 + 3 * TotalLevel
+	elseif(Class == CLASS_LEMURIAMAGE) then
+		AttackRate = Dexterity * 4 + 3 * TotalLevel
+	elseif(Class == CLASS_ILLUSIONKNIGHT) then
+		AttackRate = Dexterity * 2.5 + 3 * TotalLevel
+	elseif(Class == CLASS_ALCHEMIST) then
+		AttackRate = Dexterity * 4 + 3 * TotalLevel
+	elseif(Class == CLASS_CRUSADER) then
+		AttackRate = Dexterity * 4 + 3 * TotalLevel
+	end
+	
+	return AttackRate
+end
+
+-- Extra Damage Defense Success Rate - PvP: the chance to avoid the extra hit of a player, apart from Extra Defense; the bonuses of the PvP defense success rate add to it
+function ExtraDefenseRateCalc_PvP(Class, Strength, Dexterity, Vitality, Energy, NormalLevel, MasterLevel)
+	local DefenseRate = 0
+	local TotalLevel = NormalLevel + MasterLevel
+	
+	if(Class == CLASS_WIZARD) then
+		DefenseRate = Dexterity / 4 + 2 * TotalLevel
+	elseif(Class == CLASS_KNIGHT) then
+		DefenseRate = Dexterity / 2 + 2 * TotalLevel
+	elseif(Class == CLASS_ELF) then
+		DefenseRate = Dexterity / 10 + 2 * TotalLevel
+	elseif(Class == CLASS_GLADIATOR) then
+		DefenseRate = Dexterity / 4 + 2 * TotalLevel
+	elseif(Class == CLASS_DARKLORD) then
+		DefenseRate = Dexterity / 2 + 2 * TotalLevel
+	elseif(Class == CLASS_SUMMONER) then
+		DefenseRate = Dexterity / 2 + 2 * TotalLevel
+	elseif(Class == CLASS_RAGEFIGHTER) then
+		DefenseRate = Dexterity / 5 + 1.5 * TotalLevel
+	elseif(Class == CLASS_GROWLANCER) then
+		DefenseRate = Dexterity / 5 + 2 * TotalLevel
+	elseif(Class == CLASS_RUNEWIZARD) then
+		DefenseRate = Dexterity / 3 + 2 * TotalLevel
+	elseif(Class == CLASS_SLAYER) then
+		DefenseRate = Dexterity / 3 + 2 * TotalLevel
+	elseif(Class == CLASS_GUNCRUSHER) then
+		DefenseRate = Dexterity / 3 + 2 * TotalLevel
+	elseif(Class == CLASS_LIGHTWIZARD) then
+		DefenseRate = Dexterity / 4 + 2 * TotalLevel
+	elseif(Class == CLASS_LEMURIAMAGE) then
+		DefenseRate = Dexterity / 4 + 2 * TotalLevel
+	elseif(Class == CLASS_ILLUSIONKNIGHT) then
+		DefenseRate = Dexterity / 4 + 2 * TotalLevel
+	elseif(Class == CLASS_ALCHEMIST) then
+		DefenseRate = Dexterity / 3 + 2 * TotalLevel
+	elseif(Class == CLASS_CRUSADER) then
+		DefenseRate = Dexterity / 3 + 2 * TotalLevel
+	end
+	
+	return DefenseRate
 end
 
 -- Magic Gladiator Combat Power Increase for skills based on Energy when attacking with Staff

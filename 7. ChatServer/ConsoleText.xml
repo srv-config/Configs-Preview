@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2026 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### ConsoleText ###
+//	Texts of the console window of the ChatServer in the languages it offers
+//	The language is chosen in the console window (Alt+L) and saved as config.ini [Console] Language
+//	The file is read at the start and when the language changes
+//
+// ### ConsoleText::Text ###
+//	en: English text, the server looks the text up by it; never change it here
+//	es: Spanish
+//	pt: Portuguese (Brazil)
+//	zh: Simplified Chinese
+//	vi: Vietnamese
+//		~ An empty attribute shows the English text
+//		~ Keep every {0}, {1}...: the server puts a value there; a translation that lacks one is not used, the window shows English
+//		~ Keep ": " (an ASCII colon and a space) where the English text has it: the window colors the text before it as a label
+//		~ One line only: an attribute cannot hold a line break
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<ConsoleText>
+	<Text en="Confirm" es="Confirmar" pt="Confirmar" zh="确认" vi="Xác nhận" />
+	<Text en="Run {0}?" es="¿Ejecutar {0}?" pt="Executar {0}?" zh="执行 {0}？" vi="Chạy {0}?" />
+	<Text en="Close" es="Cerrar" pt="Fechar" zh="关闭" vi="Đóng" />
+	<Text en="Language" es="Idioma" pt="Idioma" zh="语言" vi="Ngôn ngữ" />
+	<Text en="{0} could not be read ({1}), the window shows English" es="No se pudo leer {0} ({1}), la ventana se muestra en inglés" pt="Não foi possível ler {0} ({1}), a janela fica em inglês" zh="无法读取 {0}（{1}），窗口显示英文" vi="Không đọc được {0} ({1}), cửa sổ hiển thị tiếng Anh" />
+	<Text en="{0} is used until the server stops, it could not be saved in {1} ({2})" es="{0} se usa hasta que el servidor se detenga, no se pudo guardar en {1} ({2})" pt="{0} é usado até o servidor parar, não foi possível salvar em {1} ({2})" zh="{0} 将使用到服务器停止，无法保存到 {1}（{2}）" vi="{0} được dùng đến khi máy chủ dừng, không lưu được vào {1} ({2})" />
+	<Text en="{0} saved in {1} [Console] Language" es="{0} guardado en {1} [Console] Language" pt="{0} salvo em {1} [Console] Language" zh="{0} 已保存到 {1} [Console] Language" vi="Đã lưu {0} vào {1} [Console] Language" />
+	<Text en="Log" es="Registro" pt="Log" zh="日志" vi="Nhật ký" />
+	<Text en="switch" es="cambiar" pt="alternar" zh="切换" vi="chuyển" />
+	<Text en="jump" es="ir" pt="ir" zh="跳转" vi="nhảy" />
+	<Text en="LIVE" es="EN VIVO" pt="AO VIVO" zh="实时" vi="TRỰC TIẾP" />
+	<Text en="PAUSED" es="EN PAUSA" pt="PAUSADO" zh="已暂停" vi="TẠM DỪNG" />
+	<Text en="{0} line" es="{0} línea" pt="{0} linha" zh="{0} 行" vi="{0} dòng" />
+	<Text en="{0} lines" es="{0} líneas" pt="{0} linhas" zh="{0} 行" vi="{0} dòng" />
+	<Text en="buffer {0}" es="búfer {0}" pt="buffer {0}" zh="缓冲 {0}" vi="bộ đệm {0}" />
+	<Text en="Filter log…" es="Filtrar registro…" pt="Filtrar log…" zh="筛选日志…" vi="Lọc nhật ký…" />
+	<Text en="All" es="Todos" pt="Todos" zh="全部" vi="Tất cả" />
+	<Text en="Type: {0}" es="Tipo: {0}" pt="Tipo: {0}" zh="类型: {0}" vi="Loại: {0}" />
+	<Text en="{0} of {1} commands" es="{0} de {1} comandos" pt="{0} de {1} comandos" zh="{0} / {1} 条命令" vi="{0} / {1} lệnh" />
+	<Text en="Recent log" es="Registro reciente" pt="Log recente" zh="最近日志" vi="Nhật ký gần đây" />
+	<Text en="Search all commands…" es="Buscar en todos los comandos…" pt="Buscar em todos os comandos…" zh="搜索全部命令…" vi="Tìm trong mọi lệnh…" />
+	<Text en="About" es="Acerca de" pt="Sobre" zh="关于" vi="Giới thiệu" />
+	<Text en="next field" es="campo siguiente" pt="próximo campo" zh="下一字段" vi="ô tiếp theo" />
+	<Text en="confirm" es="confirmar" pt="confirmar" zh="确认" vi="xác nhận" />
+	<Text en="cancel" es="cancelar" pt="cancelar" zh="取消" vi="hủy" />
+	<Text en="filter" es="filtrar" pt="filtrar" zh="筛选" vi="lọc" />
+	<Text en="type" es="tipo" pt="tipo" zh="类型" vi="loại" />
+	<Text en="scroll" es="desplazar" pt="rolar" zh="滚动" vi="cuộn" />
+	<Text en="back to live" es="volver al vivo" pt="voltar ao vivo" zh="回到实时" vi="về trực tiếp" />
+	<Text en="next tab" es="pestaña siguiente" pt="próxima aba" zh="下一标签页" vi="thẻ tiếp theo" />
+	<Text en="about" es="acerca de" pt="sobre" zh="关于" vi="giới thiệu" />
+	<Text en="back to Log" es="volver a Registro" pt="voltar ao Log" zh="返回日志" vi="về Nhật ký" />
+	<Text en="select" es="elegir" pt="selecionar" zh="选择" vi="chọn" />
+	<Text en="run" es="ejecutar" pt="executar" zh="执行" vi="chạy" />
+	<Text en="search all commands" es="buscar en todos los comandos" pt="buscar em todos os comandos" zh="搜索全部命令" vi="tìm trong mọi lệnh" />
+	<Text en="click or press a key to clear" es="clic o tecla para quitar" pt="clique ou tecla para limpar" zh="点击或按任意键清除" vi="nhấp hoặc nhấn phím để xóa" />
+	<Text en="Yes" es="Sí" pt="Sim" zh="是" vi="Có" />
+	<Text en="No" es="No" pt="Não" zh="否" vi="Không" />
+	<Text en="OK" es="Aceptar" pt="OK" zh="确定" vi="OK" />
+	<Text en="The choice is saved in {0} [Console] Language" es="La elección se guarda en {0} [Console] Language" pt="A escolha é salva em {0} [Console] Language" zh="选择保存在 {0} [Console] Language" vi="Lựa chọn được lưu trong {0} [Console] Language" />
+	<Text en="Chinese needs a console font with Chinese characters: Windows Terminal and a Chinese Windows have one" es="El chino necesita una fuente de consola con caracteres chinos: Windows Terminal y un Windows en chino la tienen" pt="O chinês precisa de uma fonte de console com caracteres chineses: o Windows Terminal e um Windows em chinês têm uma" zh="中文需要含中文字符的控制台字体: Windows Terminal 和中文版 Windows 自带此字体" vi="Tiếng Trung cần phông chữ console có ký tự Trung: Windows Terminal và Windows tiếng Trung có sẵn" />
+	<Text en="dialog" es="diálogo" pt="diálogo" zh="对话框" vi="hộp thoại" />
+	<Text en="{0} character" es="{0} carácter" pt="{0} caractere" zh="{0} 个字符" vi="{0} ký tự" />
+	<Text en="{0} characters" es="{0} caracteres" pt="{0} caracteres" zh="{0} 个字符" vi="{0} ký tự" />
+	<Text en="Could not copy: the clipboard is busy" es="No se pudo copiar: el portapapeles está ocupado" pt="Não foi possível copiar: a área de transferência está ocupada" zh="无法复制: 剪贴板正忙" vi="Không sao chép được: bộ nhớ tạm đang bận" />
+	<Text en="Copied {0} to the clipboard" es="{0} copiado al portapapeles" pt="{0} copiado para a área de transferência" zh="已将 {0} 复制到剪贴板" vi="Đã sao chép {0} vào bộ nhớ tạm" />
+	<Text en="Copied {0} through the terminal (OSC 52)" es="{0} copiado a través del terminal (OSC 52)" pt="{0} copiado pelo terminal (OSC 52)" zh="已通过终端复制 {0}（OSC 52）" vi="Đã sao chép {0} qua terminal (OSC 52)" />
+	<Text en="{0} Day" es="{0} día" pt="{0} dia" zh="{0} 天" vi="{0} ngày" />
+	<Text en="{0} Days" es="{0} días" pt="{0} dias" zh="{0} 天" vi="{0} ngày" />
+	<Text en="Rooms" es="Salas" pt="Salas" zh="房间" vi="Phòng" />
+	<Text en="Open room…" es="Abrir sala…" pt="Abrir sala…" zh="打开房间…" vi="Mở phòng…" />
+	<Text en="Live log and admin message" es="Registro en vivo y mensaje del admin" pt="Log ao vivo e mensagem do admin" zh="实时日志和管理员消息" vi="Nhật ký trực tiếp và tin nhắn quản trị" />
+	<Text en="Open room" es="Abrir sala" pt="Abrir sala" zh="打开房间" vi="Mở phòng" />
+	<Text en="Room:" es="Sala:" pt="Sala:" zh="房间:" vi="Phòng:" />
+	<Text en="Open" es="Abrir" pt="Abrir" zh="打开" vi="Mở" />
+	<Text en="Room number from the Rooms tab" es="Número de sala de la pestaña Salas" pt="Número da sala na aba Salas" zh="房间标签页中的房间号" vi="Số phòng trong thẻ Phòng" />
+	<Text en="Close room…" es="Cerrar sala…" pt="Fechar sala…" zh="关闭房间…" vi="Đóng phòng…" />
+	<Text en="Disconnects every participant" es="Desconecta a todos los participantes" pt="Desconecta todos os participantes" zh="断开所有参与者" vi="Ngắt kết nối mọi người tham gia" />
+	<Text en="Close room" es="Cerrar sala" pt="Fechar sala" zh="关闭房间" vi="Đóng phòng" />
+	<Text en="Every participant gets the end message and is disconnected" es="Cada participante recibe el mensaje de cierre y se desconecta" pt="Cada participante recebe a mensagem de encerramento e é desconectado" zh="每位参与者会收到结束消息并被断开" vi="Mọi người tham gia nhận tin kết thúc và bị ngắt kết nối" />
+	<Text en="Save room log…" es="Guardar registro de la sala…" pt="Salvar log da sala…" zh="保存房间日志…" vi="Lưu nhật ký phòng…" />
+	<Text en="LOG/ChatRooms" es="LOG/ChatRooms" pt="LOG/ChatRooms" zh="LOG/ChatRooms" vi="LOG/ChatRooms" />
+	<Text en="Save room log" es="Guardar registro de la sala" pt="Salvar log da sala" zh="保存房间日志" vi="Lưu nhật ký phòng" />
+	<Text en="Save" es="Guardar" pt="Salvar" zh="保存" vi="Lưu" />
+	<Text en="Saved to LOG/ChatRooms" es="Se guarda en LOG/ChatRooms" pt="Salvo em LOG/ChatRooms" zh="保存到 LOG/ChatRooms" vi="Lưu vào LOG/ChatRooms" />
+	<Text en="Participants" es="Participantes" pt="Participantes" zh="参与者" vi="Người tham gia" />
+	<Text en="Kick…" es="Expulsar…" pt="Expulsar…" zh="踢出…" vi="Đuổi…" />
+	<Text en="By character name" es="Por nombre de personaje" pt="Pelo nome do personagem" zh="按角色名" vi="Theo tên nhân vật" />
+	<Text en="Kick participant" es="Expulsar participante" pt="Expulsar participante" zh="踢出参与者" vi="Đuổi người tham gia" />
+	<Text en="Character:" es="Personaje:" pt="Personagem:" zh="角色:" vi="Nhân vật:" />
+	<Text en="Kick" es="Expulsar" pt="Expulsar" zh="踢出" vi="Đuổi" />
+	<Text en="Removed from every conversation" es="Se quita de todas las conversaciones" pt="Removido de todas as conversas" zh="从所有对话中移除" vi="Bị xóa khỏi mọi cuộc trò chuyện" />
+	<Text en="Ban character…" es="Banear personaje…" pt="Banir personagem…" zh="封禁角色…" vi="Khóa nhân vật…" />
+	<Text en="Saved in the database" es="Se guarda en la base de datos" pt="Salvo no banco de dados" zh="保存到数据库" vi="Lưu vào cơ sở dữ liệu" />
+	<Text en="Ban character" es="Banear personaje" pt="Banir personagem" zh="封禁角色" vi="Khóa nhân vật" />
+	<Text en="Ban" es="Banear" pt="Banir" zh="封禁" vi="Khóa" />
+	<Text en="Saved in the database and removed from every conversation" es="Se guarda en la base de datos y se quita de todas las conversaciones" pt="Salvo no banco de dados e removido de todas as conversas" zh="保存到数据库并从所有对话中移除" vi="Lưu vào cơ sở dữ liệu và bị xóa khỏi mọi cuộc trò chuyện" />
+	<Text en="Ban IP…" es="Banear IP…" pt="Banir IP…" zh="封禁 IP…" vi="Khóa IP…" />
+	<Text en="By IP or character name" es="Por IP o nombre de personaje" pt="Por IP ou nome do personagem" zh="按 IP 或角色名" vi="Theo IP hoặc tên nhân vật" />
+	<Text en="Ban IP" es="Banear IP" pt="Banir IP" zh="封禁 IP" vi="Khóa IP" />
+	<Text en="IP or character:" es="IP o personaje:" pt="IP ou personagem:" zh="IP 或角色:" vi="IP hoặc nhân vật:" />
+	<Text en="Saved in the database, every participant from that IP is removed" es="Se guarda en la base de datos, se quita a cada participante de esa IP" pt="Salvo no banco de dados, cada participante desse IP é removido" zh="保存到数据库，移除该 IP 的所有参与者" vi="Lưu vào cơ sở dữ liệu, mọi người tham gia từ IP đó bị xóa" />
+	<Text en="Reload" es="Recargar" pt="Recarregar" zh="重新加载" vi="Tải lại" />
+	<Text en="Prohibited words" es="Palabras prohibidas" pt="Palavras proibidas" zh="禁用词" vi="Từ cấm" />
+	<Text en="IGC_ProhibitedWords.xml" es="IGC_ProhibitedWords.xml" pt="IGC_ProhibitedWords.xml" zh="IGC_ProhibitedWords.xml" vi="IGC_ProhibitedWords.xml" />
+	<Text en="Language file" es="Archivo de idioma" pt="Arquivo de idioma" zh="语言文件" vi="Tệp ngôn ngữ" />
+	<Text en="config.ini LanguageFileName" es="config.ini LanguageFileName" pt="config.ini LanguageFileName" zh="config.ini LanguageFileName" vi="config.ini LanguageFileName" />
+	<Text en="ChatServer" es="ChatServer" pt="ChatServer" zh="ChatServer" vi="ChatServer" />
+	<Text en="Clear log view" es="Limpiar la vista del registro" pt="Limpar a visualização do log" zh="清空日志视图" vi="Xóa màn hình nhật ký" />
+	<Text en="Ctrl+L" es="Ctrl+L" pt="Ctrl+L" zh="Ctrl+L" vi="Ctrl+L" />
+	<Text en="Stop ChatServer" es="Detener ChatServer" pt="Parar ChatServer" zh="停止 ChatServer" vi="Dừng ChatServer" />
+	<Text en="Ctrl+L Clear view" es="Ctrl+L Limpiar vista" pt="Ctrl+L Limpar tela" zh="Ctrl+L 清空视图" vi="Ctrl+L Xóa màn hình" />
+	<Text en="{0} room" es="{0} sala" pt="{0} sala" zh="{0} 个房间" vi="{0} phòng" />
+	<Text en="{0} rooms" es="{0} salas" pt="{0} salas" zh="{0} 个房间" vi="{0} phòng" />
+	<Text en="{0} participant" es="{0} participante" pt="{0} participante" zh="{0} 名参与者" vi="{0} người tham gia" />
+	<Text en="{0} participants" es="{0} participantes" pt="{0} participantes" zh="{0} 名参与者" vi="{0} người tham gia" />
+	<Text en="{0} message since start" es="{0} mensaje desde el inicio" pt="{0} mensagem desde o início" zh="启动以来 {0} 条消息" vi="{0} tin nhắn từ khi khởi động" />
+	<Text en="{0} messages since start" es="{0} mensajes desde el inicio" pt="{0} mensagens desde o início" zh="启动以来 {0} 条消息" vi="{0} tin nhắn từ khi khởi động" />
+	<Text en="{0} to watch one" es="{0} para ver una" pt="{0} para acompanhar uma" zh="使用 {0} 查看房间" vi="{0} để theo dõi một phòng" />
+	<Text en="Commands" es="Comandos" pt="Comandos" zh="命令" vi="Lệnh" />
+	<Text en="Room" es="Sala" pt="Sala" zh="房间" vi="Phòng" />
+	<Text en="Count" es="Cantidad" pt="Quantidade" zh="数量" vi="Số lượng" />
+	<Text en="Messages" es="Mensajes" pt="Mensagens" zh="消息" vi="Tin nhắn" />
+	<Text en="Tickets" es="Tickets" pt="Tickets" zh="票据" vi="Vé" />
+	<Text en="Created" es="Creada" pt="Criada" zh="创建时间" vi="Tạo lúc" />
+	<Text en="No open conversations" es="No hay conversaciones abiertas" pt="Nenhuma conversa aberta" zh="没有打开的对话" vi="Không có cuộc trò chuyện nào đang mở" />
+	<Text en="Port {0}" es="Puerto {0}" pt="Porta {0}" zh="端口 {0}" vi="Cổng {0}" />
+	<Text en="port closed" es="puerto cerrado" pt="porta fechada" zh="端口已关闭" vi="cổng đã đóng" />
+	<Text en="Initializing…" es="Iniciando…" pt="Iniciando…" zh="正在初始化…" vi="Đang khởi tạo…" />
+	<Text en="Stopping…" es="Deteniendo…" pt="Parando…" zh="正在停止…" vi="Đang dừng…" />
+	<Text en="Rooms {0}" es="Salas {0}" pt="Salas {0}" zh="房间 {0}" vi="Phòng {0}" />
+	<Text en="disconnected" es="desconectado" pt="desconectado" zh="已断开" vi="mất kết nối" />
+	<Text en="connected, logging in" es="conectado, iniciando sesión" pt="conectado, fazendo login" zh="已连接，正在登录" vi="đã kết nối, đang đăng nhập" />
+	<Text en="logged in" es="sesión iniciada" pt="logado" zh="已登录" vi="đã đăng nhập" />
+	<Text en="login refused" es="inicio de sesión rechazado" pt="login recusado" zh="登录被拒绝" vi="đăng nhập bị từ chối" />
+	<Text en="connected" es="conectado" pt="conectado" zh="已连接" vi="đã kết nối" />
+	<Text en="queue {0}" es="cola {0}" pt="fila {0}" zh="队列 {0}" vi="hàng đợi {0}" />
+	<Text en="{0} failed" es="{0} fallidos" pt="{0} falhas" zh="{0} 次失败" vi="{0} thất bại" />
+	<Text en="Connected Users:" es="Usuarios conectados:" pt="Usuários conectados:" zh="已连接用户:" vi="Người dùng kết nối:" />
+	<Text en="Rooms / Participants:" es="Salas / Participantes:" pt="Salas / Participantes:" zh="房间 / 参与者:" vi="Phòng / Người tham gia:" />
+	<Text en="UpTime:" es="Tiempo activo:" pt="Tempo ativo:" zh="运行时间:" vi="Thời gian chạy:" />
+	<Text en="Port:" es="Puerto:" pt="Porta:" zh="端口:" vi="Cổng:" />
+	<Text en="Database:" es="Base de datos:" pt="Banco de dados:" zh="数据库:" vi="Cơ sở dữ liệu:" />
+	<Text en="For more visit: {0}" es="Más información en: {0}" pt="Saiba mais em: {0}" zh="更多信息请访问: {0}" vi="Xem thêm tại: {0}" />
+	<Text en="Port {0} (TCP, game clients)" es="Puerto {0} (TCP, clientes del juego)" pt="Porta {0} (TCP, clientes do jogo)" zh="端口 {0}（TCP，游戏客户端）" vi="Cổng {0} (TCP, client game)" />
+	<Text en="Database {0}" es="Base de datos {0}" pt="Banco de dados {0}" zh="数据库 {0}" vi="Cơ sở dữ liệu {0}" />
+	<Text en="messages logged" es="mensajes registrados" pt="mensagens registradas" zh="记录消息" vi="có ghi tin nhắn" />
+	<Text en="messages not logged" es="mensajes no registrados" pt="mensagens não registradas" zh="不记录消息" vi="không ghi tin nhắn" />
+	<Text en="Language file {0}" es="Archivo de idioma {0}" pt="Arquivo de idioma {0}" zh="语言文件 {0}" vi="Tệp ngôn ngữ {0}" />
+	<Text en="{0} prohibited word" es="{0} palabra prohibida" pt="{0} palavra proibida" zh="{0} 个禁用词" vi="{0} từ cấm" />
+	<Text en="{0} prohibited words" es="{0} palabras prohibidas" pt="{0} palavras proibidas" zh="{0} 个禁用词" vi="{0} từ cấm" />
+	<Text en="Do you want to close {0}?" es="¿Quieres cerrar {0}?" pt="Deseja fechar {0}?" zh="要关闭 {0} 吗？" vi="Bạn muốn đóng {0}?" />
+	<Text en="{0} in {1} will be disconnected" es="{0} en {1} se desconectarán" pt="{0} em {1} serão desconectados" zh="{1} 中的 {0} 将被断开" vi="{0} trong {1} sẽ bị ngắt kết nối" />
+	<Text en="Room {0}" es="Sala {0}" pt="Sala {0}" zh="房间 {0}" vi="Phòng {0}" />
+	<Text en="Cancel" es="Cancelar" pt="Cancelar" zh="取消" vi="Hủy" />
+	<Text en="Room {0} is closed, the log can still be saved" es="La sala {0} está cerrada, el registro aún se puede guardar" pt="A sala {0} está fechada, o log ainda pode ser salvo" zh="房间 {0} 已关闭，仍可保存日志" vi="Phòng {0} đã đóng, vẫn có thể lưu nhật ký" />
+	<Text en="{0} participant:" es="{0} participante:" pt="{0} participante:" zh="{0} 名参与者:" vi="{0} người tham gia:" />
+	<Text en="{0} participants:" es="{0} participantes:" pt="{0} participantes:" zh="{0} 名参与者:" vi="{0} người tham gia:" />
+	<Text en="{0} message" es="{0} mensaje" pt="{0} mensagem" zh="{0} 条消息" vi="{0} tin nhắn" />
+	<Text en="{0} messages" es="{0} mensajes" pt="{0} mensagens" zh="{0} 条消息" vi="{0} tin nhắn" />
+	<Text en="created {0}" es="creada {0}" pt="criada {0}" zh="创建于 {0}" vi="tạo lúc {0}" />
+	<Text en="No messages yet" es="Aún no hay mensajes" pt="Ainda não há mensagens" zh="暂无消息" vi="Chưa có tin nhắn" />
+	<Text en="Close room {0}? Every participant gets the end message and is disconnected" es="¿Cerrar la sala {0}? Cada participante recibe el mensaje de cierre y se desconecta" pt="Fechar a sala {0}? Cada participante recebe a mensagem de encerramento e é desconectado" zh="关闭房间 {0}？每位参与者会收到结束消息并被断开" vi="Đóng phòng {0}? Mọi người tham gia nhận tin kết thúc và bị ngắt kết nối" />
+	<Text en="Message:" es="Mensaje:" pt="Mensagem:" zh="消息:" vi="Tin nhắn:" />
+	<Text en="sent to the room as [!]" es="se envía a la sala como [!]" pt="enviada para a sala como [!]" zh="以 [!] 发送到房间" vi="gửi vào phòng dưới dạng [!]" />
+	<Text en="Send" es="Enviar" pt="Enviar" zh="发送" vi="Gửi" />
+	<Text en="Save log" es="Guardar registro" pt="Salvar log" zh="保存日志" vi="Lưu nhật ký" />
+	<Text en="Enter a room number" es="Escribe un número de sala" pt="Digite um número de sala" zh="请输入房间号" vi="Nhập số phòng" />
+	<Text en="Enter a value" es="Escribe un valor" pt="Digite um valor" zh="请输入值" vi="Nhập giá trị" />
+	<Text en="Room {0} is not open" es="La sala {0} no está abierta" pt="A sala {0} não está aberta" zh="房间 {0} 未打开" vi="Phòng {0} không mở" />
+	<Text en="Closing the room, see the log" es="Cerrando la sala, mira el registro" pt="Fechando a sala, veja o log" zh="正在关闭房间，请查看日志" vi="Đang đóng phòng, xem nhật ký" />
+	<Text en="The room is closed" es="La sala está cerrada" pt="A sala está fechada" zh="房间已关闭" vi="Phòng đã đóng" />
+	<Text en="Enter a message" es="Escribe un mensaje" pt="Digite uma mensagem" zh="请输入消息" vi="Nhập tin nhắn" />
+	<Text en="Saving to LOG/ChatRooms, see the log" es="Guardando en LOG/ChatRooms, mira el registro" pt="Salvando em LOG/ChatRooms, veja o log" zh="正在保存到 LOG/ChatRooms，请查看日志" vi="Đang lưu vào LOG/ChatRooms, xem nhật ký" />
+	<Text en="The room is already closed" es="La sala ya está cerrada" pt="A sala já está fechada" zh="房间已经关闭" vi="Phòng đã đóng rồi" />
+</ConsoleText>

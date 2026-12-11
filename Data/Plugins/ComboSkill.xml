@@ -56,6 +56,7 @@
 		<Skill Pos="0" SkillId="328" />
 		<Skill Pos="0" SkillId="329" />
 		<Skill Pos="0" SkillId="631" />
+		<Skill Pos="0" SkillId="813" />
 		<Skill Pos="1" SkillId="330" />
 		<Skill Pos="1" SkillId="331" />
 		<Skill Pos="1" SkillId="336" />
@@ -71,6 +72,17 @@
 		<Skill Pos="1" SkillId="1069" />
 		<Skill Pos="1" SkillId="1071" />
 		<Skill Pos="1" SkillId="1072" />
+		<Skill Pos="1" SkillId="807" />
+		<Skill Pos="1" SkillId="809" />
+		<Skill Pos="1" SkillId="811" />
+		<Skill Pos="1" SkillId="812" />
+		<Skill Pos="1" SkillId="929" />
+		<Skill Pos="1" SkillId="930" />
+		<Skill Pos="1" SkillId="1202" />
+		<Skill Pos="1" SkillId="1203" />
+		<Skill Pos="1" SkillId="1501" />
+		<Skill Pos="1" SkillId="2040" />
+		<Skill Pos="1" SkillId="2043" />
 	</Class>
 	
 	<Class Id="2" StaminaCost="5" ComboTriggerCount="3"> <!-- Fairy Elf -->

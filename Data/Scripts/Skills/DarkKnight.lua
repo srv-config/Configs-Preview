@@ -478,7 +478,7 @@ function StrikeOfDestructionStrengthener_DarkKnight(oPlayer, oTarget, InDamage, 
 end
 
 -- SkillID: 809, Strike of Destruction Mastery
-function StrikeOfDestructionMastery_DarkKnight(oPlayer, oTarget, InDamage, BarrageCount, SkillTreeValue)
+function StrikeOfDestructionMastery_DarkKnight(oPlayer, oTarget, InDamage, BarrageCount)
 	local Strength = Stats.Get(oPlayer, STAT_STRENGTH, STAT_BOTHTYPE)
 	local Agility = Stats.Get(oPlayer, STAT_AGILITY, STAT_BOTHTYPE)
 	local RageAttackPower = 100
@@ -490,9 +490,9 @@ function StrikeOfDestructionMastery_DarkKnight(oPlayer, oTarget, InDamage, Barra
 	local OutDamage = 0
 
 	if (BarrageCount == 1) then
-		OutDamage = ((InDamage * 0.8) * (RageAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 0.8) * RageAttackPower / 100
 	elseif (BarrageCount == 2) then
-		OutDamage = ((InDamage * 1.0) * (RageAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 1.0) * RageAttackPower / 100
 	end
 
 	return OutDamage

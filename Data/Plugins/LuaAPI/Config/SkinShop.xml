@@ -9,7 +9,7 @@
 // ============================================================
 //
 // ### SkinShop ###
-//	The server reads this file, the client reads it as Data\Local\SkinShop.bmd, encrypted like CustomText.bmd; both must be the same file
+//	The server reads this file, the client reads it as Data\Local\SkinShop.xdc, encrypted with IGC File Encrypt in Standard mode; both must be the same file
 //
 //	DefaultCurrency: Currency of every price that names none of its own, ID of SkinShop::Currencies::Currency
 //	Key: Key or key combination that opens and closes the shop window; left empty, the window has no key
@@ -32,7 +32,13 @@
 //
 // ### SkinShop::Skins::Skin ###
 //	ID: Skin identification number, 1-65534; the server and the database know the skin by it, never reuse one
-//	Monster: Monster index the character turns into (MonsterList.xml or a CustomMonster ID)
+//	Monster: Monster index the character turns into (MonsterList.xml or a CustomMonster ID); a skin with a Model has an ID of its own, see SkinShop::Skins::Skin::Model
+//	Player: How the character plays in the skin, shown in the shop as a Monster or Player badge, optional
+//		~ 0: Monster, the character moves and attacks with the monster's own animations and casts no skills, as a monster transformation ring does (default)
+//		~ 1: Player, skills, movement and animations stay those of the character, as with the Panda, Skeleton and Jack O'Lantern rings
+//		~ For a game monster the client decides how it plays and Player only sets the badge: give it the value that matches the monster
+//		~ For a skin with a Model, Player also sets the kind of the model, see SkinShop::Skins::Skin::Model
+//
 //	NameID: Skin name, Msg ID in the client's CustomText.xml, section SkinShop
 //	SummaryID: One short line under the name in the list, the price sits beside it; Msg ID in CustomText.xml, section SkinShop
 //	DescriptionID: Longer text in Skin info, Msg ID in CustomText.xml, section SkinShop
@@ -52,6 +58,24 @@
 //	Price: Price in the option's currency
 //	Currency: Overrides the skin's currency for this option only, optional
 //
+// ### SkinShop::Skins::Skin::Model ###
+//	A model from outside the game's files, optional, one per skin; the client loads Path\File.bmd and the textures from the same folder
+//	The Monster of such a skin is its own ID, 995-2499, used by no monster in CustomMonster.xml and by no other skin with a Model
+//	A Model whose .bmd the client cannot find is listed in a message box when the client starts; check a new model in the client before the skin goes on sale
+//
+//	Path: Folder of the model, relative to the client folder, for example Data\Custom\Skins\
+//		~ Path + File + .bmd must be at most 63 characters
+//
+//	File: Model file name without .bmd, up to 47 characters
+//	Scale: Model size, float; Monster kind only, a Player model has the size of the character (default 1)
+//	HiddenMesh: Mesh of the model that is not drawn, -1 for none
+//	BlendMesh: Mesh of the model drawn with light blending, -1 for none
+//	AnimSpeed: Speed of the model's animations, float; Monster kind only (default 0.25)
+//	The Player attribute of the skin picks the kind of the model:
+//		~ 0: Monster, a model with bones of its own and the actions of a monster (stand, walk, attack, die), made like a CustomMonster model
+//		~ 1: Player, a model made on the bones of the game's player.bmd, drawn in place of the character's body like the ring models, with the player's animations
+//	Example: <Skin ID="20" Monster="2400" Player="0" NameID="140" SummaryID="141" DescriptionID="142"><Model Path="Data\Custom\Skins\" File="Dragon" Scale="1" HiddenMesh="-1" BlendMesh="-1" AnimSpeed="0.25" /><Option Days="7" Price="300" /></Skin>
+//
 // STRICTLY NO COMMENTS INSIDE TAGS
 -->
 
@@ -63,34 +87,34 @@
 		<Currency ID="3" NameID="56" ShortID="57" Icon="Custom\Interface\SkinShop\CoinRuud.tga" />
 	</Currencies>
 	<Skins>
-		<Skin ID="1" Monster="503" NameID="100" SummaryID="101" DescriptionID="102"> <!-- Transformed Panda -->
+		<Skin ID="1" Monster="503" Player="1" NameID="100" SummaryID="101" DescriptionID="102"> <!-- Transformed Panda -->
 			<Option Days="7" Price="300" />
 			<Option Days="30" Price="900" />
 			<Option Price="4000" />
 		</Skin>
-		<Skin ID="2" Monster="548" NameID="103" SummaryID="104" DescriptionID="105"> <!-- Transformed Skeleton -->
+		<Skin ID="2" Monster="548" Player="1" NameID="103" SummaryID="104" DescriptionID="105"> <!-- Transformed Skeleton -->
 			<Option Days="7" Price="250" />
 			<Option Price="3500" />
 		</Skin>
-		<Skin ID="3" Monster="373" NameID="106" SummaryID="107" DescriptionID="108" Currency="3"> <!-- Jack Olantern -->
+		<Skin ID="3" Monster="373" Player="1" NameID="106" SummaryID="107" DescriptionID="108" Currency="3"> <!-- Jack Olantern -->
 			<Option Days="3" Price="1500" />
 			<Option Days="14" Price="5000" />
 		</Skin>
-		<Skin ID="4" Monster="2" NameID="109" SummaryID="110" DescriptionID="111"> <!-- Budge Dragon -->
+		<Skin ID="4" Monster="2" Player="0" NameID="109" SummaryID="110" DescriptionID="111"> <!-- Budge Dragon -->
 			<Option Hours="12" Price="5000000" Currency="0" />
 			<Option Days="7" Price="150" />
 		</Skin>
-		<Skin ID="5" Monster="9" NameID="112" SummaryID="113" DescriptionID="114"> <!-- Thunder Lich -->
+		<Skin ID="5" Monster="9" Player="0" NameID="112" SummaryID="113" DescriptionID="114"> <!-- Thunder Lich -->
 			<Option Days="30" Price="1200" />
 		</Skin>
-		<Skin ID="6" Monster="41" NameID="115" SummaryID="116" DescriptionID="117"> <!-- Death Cow -->
+		<Skin ID="6" Monster="41" Player="0" NameID="115" SummaryID="116" DescriptionID="117"> <!-- Death Cow -->
 			<Option Days="7" Price="400" />
 			<Option Days="30" Price="1100" Currency="2" />
 		</Skin>
-		<Skin ID="7" Monster="43" NameID="118" SummaryID="119" DescriptionID="120"> <!-- Golden Budge Dragon -->
+		<Skin ID="7" Monster="43" Player="0" NameID="118" SummaryID="119" DescriptionID="120"> <!-- Golden Budge Dragon -->
 			<Option Price="9000" />
 		</Skin>
-		<Skin ID="8" Monster="62" NameID="121" SummaryID="122" DescriptionID="123"> <!-- Mutant -->
+		<Skin ID="8" Monster="62" Player="0" NameID="121" SummaryID="122" DescriptionID="123"> <!-- Mutant -->
 			<Option Days="7" Price="350" />
 			<Option Days="30" Price="1000" />
 		</Skin>

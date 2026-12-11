@@ -49,10 +49,12 @@
 //	ParentSkill1 - Parent (leading) Skill ID
 //	ParentSkill2 - Parent 2 (leading) Skill ID
 //	MagicNumber: ID of master skill, see SkillList.xml -> Damage
-//	ValueType:
-//		~ 0: None
-//		~ 1: Damage increase by %d
-//		~ 2: Cooldown reduction by %d
+//	ValueType: What the skill's value does (SkillList.xml -> Damage, a SkillTree formula of FormulaData.xml, taken at the points invested)
+//		~ 0: Nothing by itself: the value is a range, target count, chance, percent or duration the skill's own code uses, or the skill is a passive one
+//		~ 1: Adds the value to the skill's damage, as the skill's own Damage, so the skill's formula in Scripts\Skills multiplies both; along the Brand chain (SkillList.xml -> Brand) the values of all skills set to 1 add up, the sum the client shows
+//		~ 2: Takes the value, in seconds, off the skill's cooldown (SkillList.xml -> Delay); along the Brand chain the values of all skills set to 2 add up, as the client counts it
+//		~ Set 1 when the tooltip reads "damage / attack power increases by %d" (Mastery included), 0 when it only changes range, targets, chances or percents, 2 when it reads "reduces the cooldown by %d sec"
+//		~ Fire Scream Mastery (520) and Spin Step Mastery (690) add their value to their explosion, ValueType does not add it to the skill's damage
 //
 //	Name: Name of the skill, used for logging and in-file description purpose
 //
@@ -91,15 +93,15 @@
 			<Skill Index="41" ReqMinPoint="10" MaxPoint="10" ParentSkill1="0" ParentSkill2="0" MagicNumber="802" ValueType="0" Name="Sword's Fury Mastery" />
 			<Skill Index="46" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="335" ValueType="0" Name="Weapon Mastery" />
 			<Skill Index="47" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="803" ValueType="0" Name="Solid Protection Strengthener" />
-			<Skill Index="49" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="336" ValueType="0" Name="Death Stab Strengthener" />
+			<Skill Index="49" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="929" ValueType="1" Name="Fire Blow Strengthener" />
 			<Skill Index="51" ReqMinPoint="1" MaxPoint="20" ParentSkill1="803" ParentSkill2="0" MagicNumber="804" ValueType="0" Name="Solid Protection Proficiency" />
 			<Skill Index="52" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="334" ValueType="0" Name="Maximum Life Increase" />
-			<Skill Index="53" ReqMinPoint="1" MaxPoint="20" ParentSkill1="336" ParentSkill2="0" MagicNumber="339" ValueType="1" Name="Death Stab Proficiency" />
+			<Skill Index="53" ReqMinPoint="1" MaxPoint="20" ParentSkill1="929" ParentSkill2="0" MagicNumber="930" ValueType="1" Name="Fire Blow Mastery" />
 			<Skill Index="56" ReqMinPoint="1" MaxPoint="20" ParentSkill1="334" ParentSkill2="0" MagicNumber="338" ValueType="0" Name="Maximum Mana Increase" />
 			<Skill Index="59" ReqMinPoint="10" MaxPoint="10" ParentSkill1="806" ParentSkill2="0" MagicNumber="807" ValueType="0" Name="Strike of Destruction Strengthener" />
 			<Skill Index="55" ReqMinPoint="1" MaxPoint="20" ParentSkill1="804" ParentSkill2="0" MagicNumber="806" ValueType="0" Name="Solid Protection Mastery" />
 			<Skill Index="60" ReqMinPoint="1" MaxPoint="20" ParentSkill1="338" ParentSkill2="0" MagicNumber="341" ValueType="0" Name="Maximum AG Increase" />
-			<Skill Index="63" ReqMinPoint="1" MaxPoint="20" ParentSkill1="807" ParentSkill2="0" MagicNumber="809" ValueType="0" Name="Strike of Destruction Mastery" />
+			<Skill Index="63" ReqMinPoint="1" MaxPoint="20" ParentSkill1="807" ParentSkill2="0" MagicNumber="809" ValueType="1" Name="Strike of Destruction Mastery" />
 			<Skill Index="57" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="345" ValueType="0" Name="Combo Strengthener" />
 			<Skill Index="64" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="743" ValueType="0" Name="Max HP Boost" />
 			<Skill Index="66" ReqMinPoint="10" MaxPoint="10" ParentSkill1="0" ParentSkill2="0" MagicNumber="344" ValueType="0" Name="Blood Storm" />
@@ -328,8 +330,8 @@
 			<Skill Index="41" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="774" ValueType="1" Name="Explosion Strengthener" />
 			<Skill Index="42" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="775" ValueType="1" Name="Requiem Strengthener" />
 			<Skill Index="43" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="776" ValueType="1" Name="Pollution Strengthener" />
-			<Skill Index="45" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="455" ValueType="0" Name="Chain Lightning Strengthener" />
-			<Skill Index="47" ReqMinPoint="1" MaxPoint="20" ParentSkill1="776" ParentSkill2="0" MagicNumber="777" ValueType="0" Name="Pollution Strengthener" />
+			<Skill Index="45" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="455" ValueType="1" Name="Chain Lightning Strengthener" />
+			<Skill Index="47" ReqMinPoint="1" MaxPoint="20" ParentSkill1="776" ParentSkill2="0" MagicNumber="777" ValueType="1" Name="Pollution Strengthener" />
 			<Skill Index="48" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="454" ValueType="0" Name="Sleep Strengthener" />
 			<Skill Index="49" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="456" ValueType="1" Name="Lightning Shock Strengthener" />
 			<Skill Index="51" ReqMinPoint="1" MaxPoint="20" ParentSkill1="777" ParentSkill2="0" MagicNumber="778" ValueType="1" Name="Pollution Mastery" />
@@ -413,7 +415,7 @@
 			<Skill Index="50" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="487" ValueType="1" Name="Evil Spirit Strengthener" />
 			<Skill Index="51" ReqMinPoint="1" MaxPoint="20" ParentSkill1="487" ParentSkill2="0" MagicNumber="488" ValueType="0" Name="Magic Mastery" />
 			<Skill Index="52" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="334" ValueType="0" Name="Maximum Life Increase" />
-			<Skill Index="53" ReqMinPoint="1" MaxPoint="20" ParentSkill1="490" ParentSkill2="0" MagicNumber="493" ValueType="1" Name="Fire Slash Mastery" />
+			<Skill Index="53" ReqMinPoint="1" MaxPoint="20" ParentSkill1="490" ParentSkill2="0" MagicNumber="493" ValueType="0" Name="Fire Slash Mastery" />
 			<Skill Index="55" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="496" ValueType="1" Name="Gigantic Storm Strengthener" />
 			<Skill Index="56" ReqMinPoint="1" MaxPoint="20" ParentSkill1="334" ParentSkill2="0" MagicNumber="338" ValueType="0" Name="Maximum Mana Increase" />
 			<Skill Index="57" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="865" ValueType="0" Name="Spiral Charge Strengthener" />
@@ -491,7 +493,7 @@
 			<Skill Index="42" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="518" ValueType="1" Name="Fire Scream Strengthener" />
 			<Skill Index="43" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="523" ValueType="1" Name="Chaotic Diseier Strengthener" />
 			<Skill Index="44" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="519" ValueType="1" Name="Electric Spark Strengthener" />
-			<Skill Index="46" ReqMinPoint="1" MaxPoint="20" ParentSkill1="518" ParentSkill2="0" MagicNumber="520" ValueType="1" Name="Fire Scream Mastery" />
+			<Skill Index="46" ReqMinPoint="1" MaxPoint="20" ParentSkill1="518" ParentSkill2="0" MagicNumber="520" ValueType="0" Name="Fire Scream Mastery" />
 			<Skill Index="47" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="513" ValueType="0" Name="Weapon Mastery" />
 			<Skill Index="49" ReqMinPoint="1" MaxPoint="20" ParentSkill1="508" ParentSkill2="0" MagicNumber="911" ValueType="1" Name="Spirit Blast Strengthener" />
 			<Skill Index="50" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="510" ValueType="1" Name="Horse Strengthener" />
@@ -635,14 +637,14 @@
 			<Skill Index="43" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="687" ValueType="1" Name="Spin Step Strengthener" />
 			<Skill Index="48" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="689" ValueType="0" Name="Weapon Mastery" />
 			<Skill Index="49" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="693" ValueType="1" Name="Obsidian Strengthener" />
-			<Skill Index="50" ReqMinPoint="10" MaxPoint="10" ParentSkill1="688" ParentSkill2="0" MagicNumber="691" ValueType="1" Name="Harsh Strike Mastery" />
-			<Skill Index="51" ReqMinPoint="1" MaxPoint="20" ParentSkill1="687" ParentSkill2="0" MagicNumber="690" ValueType="1" Name="Spin Step Mastery" />
+			<Skill Index="50" ReqMinPoint="10" MaxPoint="10" ParentSkill1="688" ParentSkill2="0" MagicNumber="691" ValueType="0" Name="Harsh Strike Mastery" />
+			<Skill Index="51" ReqMinPoint="1" MaxPoint="20" ParentSkill1="687" ParentSkill2="0" MagicNumber="690" ValueType="0" Name="Spin Step Mastery" />
 			<Skill Index="52" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="334" ValueType="0" Name="Maximum Life Increase" />
 			<Skill Index="54" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="696" ValueType="1" Name="Breche Strengthener" />
 			<Skill Index="55" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="692" ValueType="1" Name="Magic Pin Strengthener" />
 			<Skill Index="56" ReqMinPoint="1" MaxPoint="20" ParentSkill1="334" ParentSkill2="0" MagicNumber="338" ValueType="0" Name="Maximum Mana Increase" />
 			<Skill Index="57" ReqMinPoint="1" MaxPoint="20" ParentSkill1="698" ParentSkill2="0" MagicNumber="699" ValueType="1" Name="Shining Peak Strengthener" />
-			<Skill Index="58" ReqMinPoint="10" MaxPoint="10" ParentSkill1="696" ParentSkill2="0" MagicNumber="698" ValueType="1" Name="Breche Mastery" />
+			<Skill Index="58" ReqMinPoint="10" MaxPoint="10" ParentSkill1="696" ParentSkill2="0" MagicNumber="698" ValueType="0" Name="Breche Mastery" />
 			<Skill Index="59" ReqMinPoint="10" MaxPoint="10" ParentSkill1="692" ParentSkill2="0" MagicNumber="695" ValueType="0" Name="Magic Pin Mastery" />
 			<Skill Index="60" ReqMinPoint="1" MaxPoint="20" ParentSkill1="338" ParentSkill2="0" MagicNumber="341" ValueType="0" Name="Maximum AG Increase" />
 			<Skill Index="62" ReqMinPoint="1" MaxPoint="20" ParentSkill1="698" ParentSkill2="0" MagicNumber="896" ValueType="1" Name="Wild Breath Strengthener" />
@@ -713,7 +715,7 @@
 			<Skill Index="44" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="748" ValueType="1" Name="Magic Arrow Strengthener" />
 			<Skill Index="45" ReqMinPoint="1" MaxPoint="20" ParentSkill1="380" ParentSkill2="0" MagicNumber="383" ValueType="0" Name="Expansion of Wizardry Mastery" />
 			<Skill Index="47" ReqMinPoint="1" MaxPoint="20" ParentSkill1="378" ParentSkill2="0" MagicNumber="381" ValueType="1" Name="Inferno Strengthener" />
-			<Skill Index="48" ReqMinPoint="1" MaxPoint="20" ParentSkill1="748" ParentSkill2="0" MagicNumber="749" ValueType="0" Name="Magic Arrow Mastery" />
+			<Skill Index="48" ReqMinPoint="1" MaxPoint="20" ParentSkill1="748" ParentSkill2="0" MagicNumber="749" ValueType="1" Name="Magic Arrow Mastery" />
 			<Skill Index="49" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="765" ValueType="0" Name="Burst Strengthener" />
 			<Skill Index="50" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="768" ValueType="0" Name="Haste Strengthener" />
 			<Skill Index="51" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="334" ValueType="0" Name="Maximum Life Increase" />
@@ -725,7 +727,7 @@
 			<Skill Index="59" ReqMinPoint="1" MaxPoint="20" ParentSkill1="338" ParentSkill2="0" MagicNumber="341" ValueType="0" Name="Maximum AG Increase" />
 			<Skill Index="60" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="750" ValueType="1" Name="Plasma Ball Strengthener" />
 			<Skill Index="63" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="743" ValueType="0" Name="Max HP Boost" />
-			<Skill Index="64" ReqMinPoint="1" MaxPoint="20" ParentSkill1="750" ParentSkill2="0" MagicNumber="751" ValueType="0" Name="Plasma Ball Mastery" />
+			<Skill Index="64" ReqMinPoint="1" MaxPoint="20" ParentSkill1="750" ParentSkill2="0" MagicNumber="751" ValueType="1" Name="Plasma Ball Mastery" />
 			<Skill Index="66" ReqMinPoint="10" MaxPoint="10" ParentSkill1="0" ParentSkill2="0" MagicNumber="495" ValueType="0" Name="Earth Prison" />
 			<Skill Index="70" ReqMinPoint="1" MaxPoint="20" ParentSkill1="495" ParentSkill2="0" MagicNumber="497" ValueType="1" Name="Earth Prison Strengthener" />
 		</Tree>
@@ -1123,7 +1125,7 @@
 		</Tree>
 		<Tree Type="1">
 			<Skill Index="37" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="325" ValueType="0" Name="Attack Success Rate Increase" />
-			<Skill Index="41" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="900" ValueType="0" Name="Angel Homunculus Strengthener" />
+			<Skill Index="41" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="900" ValueType="1" Name="Angel Homunculus Strengthener" />
 			<Skill Index="42" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="378" ValueType="1" Name="Flame Strengthener" />
 			<Skill Index="43" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="380" ValueType="0" Name="Expansion of Wizardry Power Up" />
 			<Skill Index="44" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="379" ValueType="1" Name="Lightning Strengthener" />
@@ -1137,7 +1139,7 @@
 			<Skill Index="55" ReqMinPoint="1" MaxPoint="20" ParentSkill1="334" ParentSkill2="0" MagicNumber="338" ValueType="0" Name="Maximum Mana Increase" />
 			<Skill Index="56" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="389" ValueType="1" Name="Ice Strengthener" />
 			<Skill Index="57" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="390" ValueType="1" Name="Meteor Strengthener" />
-			<Skill Index="58" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="903" ValueType="0" Name="Ignition Bomber Strengthener" />
+			<Skill Index="58" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="903" ValueType="1" Name="Ignition Bomber Strengthener" />
 			<Skill Index="59" ReqMinPoint="1" MaxPoint="20" ParentSkill1="338" ParentSkill2="0" MagicNumber="341" ValueType="0" Name="Maximum AG Increase" />
 			<Skill Index="60" ReqMinPoint="1" MaxPoint="20" ParentSkill1="389" ParentSkill2="0" MagicNumber="391" ValueType="1" Name="Ice Storm Strengthener" />
 			<Skill Index="62" ReqMinPoint="10" MaxPoint="10" ParentSkill1="903" ParentSkill2="0" MagicNumber="904" ValueType="0" Name="Ignition Bomber Mastery" />
@@ -1145,7 +1147,7 @@
 			<Skill Index="66" ReqMinPoint="10" MaxPoint="10" ParentSkill1="0" ParentSkill2="0" MagicNumber="495" ValueType="0" Name="Earth Prison" />
 			<Skill Index="68" ReqMinPoint="10" MaxPoint="10" ParentSkill1="0" ParentSkill2="0" MagicNumber="905" ValueType="0" Name="Confusion Stone Strengthener" />
 			<Skill Index="69" ReqMinPoint="10" MaxPoint="10" ParentSkill1="0" ParentSkill2="0" MagicNumber="642" ValueType="0" Name="Illusion" />
-			<Skill Index="70" ReqMinPoint="1" MaxPoint="20" ParentSkill1="495" ParentSkill2="0" MagicNumber="497" ValueType="0" Name="Earth Prison Strengthener" />
+			<Skill Index="70" ReqMinPoint="1" MaxPoint="20" ParentSkill1="495" ParentSkill2="0" MagicNumber="497" ValueType="1" Name="Earth Prison Strengthener" />
 			<Skill Index="72" ReqMinPoint="1" MaxPoint="20" ParentSkill1="905" ParentSkill2="0" MagicNumber="906" ValueType="0" Name="Confusion Stone Mastery" />
 		</Tree>
 		<Tree Type="2">
@@ -1202,7 +1204,7 @@
 			<Skill Index="41" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="919" ValueType="1" Name="Divine Fall Strengthener" />
 			<Skill Index="42" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="811" ValueType="1" Name="Tornado Strengthener" />
 			<Skill Index="43" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="812" ValueType="1" Name="Anger Blow Strengthener" />
-			<Skill Index="45" ReqMinPoint="10" MaxPoint="10" ParentSkill1="919" ParentSkill2="0" MagicNumber="920" ValueType="01" Name="Divine Fall Mastery" />
+			<Skill Index="45" ReqMinPoint="10" MaxPoint="10" ParentSkill1="919" ParentSkill2="0" MagicNumber="920" ValueType="0" Name="Divine Fall Mastery" />
 			<Skill Index="47" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="925" ValueType="0" Name="Weapon Mastery" />
 			<Skill Index="50" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="921" ValueType="1" Name="Holly Sweep Strengthener" />
 			<Skill Index="52" ReqMinPoint="1" MaxPoint="20" ParentSkill1="0" ParentSkill2="0" MagicNumber="334" ValueType="0" Name="Maximum Life Increase" />

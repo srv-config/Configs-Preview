@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2026 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### ConsoleText ###
+//	Texts of the console window of the DataServer in the languages it offers
+//	The language is chosen in the console window (Alt+L) and saved as config.ini [Console] Language
+//	The file is read at the start and when the language changes
+//
+// ### ConsoleText::Text ###
+//	en: English text, the server looks the text up by it; never change it here
+//	es: Spanish
+//	pt: Portuguese (Brazil)
+//	zh: Simplified Chinese
+//	vi: Vietnamese
+//		~ An empty attribute shows the English text
+//		~ Keep every {0}, {1}...: the server puts a value there; a translation that lacks one is not used, the window shows English
+//		~ Keep ": " (an ASCII colon and a space) where the English text has it: the window colors the text before it as a label
+//		~ One line only: an attribute cannot hold a line break
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<ConsoleText>
+	<Text en="Confirm" es="Confirmar" pt="Confirmar" zh="确认" vi="Xác nhận" />
+	<Text en="Run {0}?" es="¿Ejecutar {0}?" pt="Executar {0}?" zh="执行 {0}？" vi="Chạy {0}?" />
+	<Text en="Close" es="Cerrar" pt="Fechar" zh="关闭" vi="Đóng" />
+	<Text en="Language" es="Idioma" pt="Idioma" zh="语言" vi="Ngôn ngữ" />
+	<Text en="{0} could not be read ({1}), the window shows English" es="No se pudo leer {0} ({1}), la ventana se muestra en inglés" pt="Não foi possível ler {0} ({1}), a janela fica em inglês" zh="无法读取 {0}（{1}），窗口显示英文" vi="Không đọc được {0} ({1}), cửa sổ hiển thị tiếng Anh" />
+	<Text en="{0} is used until the server stops, it could not be saved in {1} ({2})" es="{0} se usa hasta que el servidor se detenga, no se pudo guardar en {1} ({2})" pt="{0} é usado até o servidor parar, não foi possível salvar em {1} ({2})" zh="{0} 将使用到服务器停止，无法保存到 {1}（{2}）" vi="{0} được dùng đến khi máy chủ dừng, không lưu được vào {1} ({2})" />
+	<Text en="{0} saved in {1} [Console] Language" es="{0} guardado en {1} [Console] Language" pt="{0} salvo em {1} [Console] Language" zh="{0} 已保存到 {1} [Console] Language" vi="Đã lưu {0} vào {1} [Console] Language" />
+	<Text en="Log" es="Registro" pt="Log" zh="日志" vi="Nhật ký" />
+	<Text en="switch" es="cambiar" pt="alternar" zh="切换" vi="chuyển" />
+	<Text en="jump" es="ir" pt="ir" zh="跳转" vi="nhảy" />
+	<Text en="LIVE" es="EN VIVO" pt="AO VIVO" zh="实时" vi="TRỰC TIẾP" />
+	<Text en="PAUSED" es="EN PAUSA" pt="PAUSADO" zh="已暂停" vi="TẠM DỪNG" />
+	<Text en="{0} line" es="{0} línea" pt="{0} linha" zh="{0} 行" vi="{0} dòng" />
+	<Text en="{0} lines" es="{0} líneas" pt="{0} linhas" zh="{0} 行" vi="{0} dòng" />
+	<Text en="buffer {0}" es="búfer {0}" pt="buffer {0}" zh="缓冲 {0}" vi="bộ đệm {0}" />
+	<Text en="Filter log…" es="Filtrar registro…" pt="Filtrar log…" zh="筛选日志…" vi="Lọc nhật ký…" />
+	<Text en="All" es="Todos" pt="Todos" zh="全部" vi="Tất cả" />
+	<Text en="Type: {0}" es="Tipo: {0}" pt="Tipo: {0}" zh="类型: {0}" vi="Loại: {0}" />
+	<Text en="{0} of {1} commands" es="{0} de {1} comandos" pt="{0} de {1} comandos" zh="{0} / {1} 条命令" vi="{0} / {1} lệnh" />
+	<Text en="Recent log" es="Registro reciente" pt="Log recente" zh="最近日志" vi="Nhật ký gần đây" />
+	<Text en="Search all commands…" es="Buscar en todos los comandos…" pt="Buscar em todos os comandos…" zh="搜索全部命令…" vi="Tìm trong mọi lệnh…" />
+	<Text en="About" es="Acerca de" pt="Sobre" zh="关于" vi="Giới thiệu" />
+	<Text en="next field" es="campo siguiente" pt="próximo campo" zh="下一字段" vi="ô tiếp theo" />
+	<Text en="confirm" es="confirmar" pt="confirmar" zh="确认" vi="xác nhận" />
+	<Text en="cancel" es="cancelar" pt="cancelar" zh="取消" vi="hủy" />
+	<Text en="filter" es="filtrar" pt="filtrar" zh="筛选" vi="lọc" />
+	<Text en="type" es="tipo" pt="tipo" zh="类型" vi="loại" />
+	<Text en="scroll" es="desplazar" pt="rolar" zh="滚动" vi="cuộn" />
+	<Text en="back to live" es="volver al vivo" pt="voltar ao vivo" zh="回到实时" vi="về trực tiếp" />
+	<Text en="next tab" es="pestaña siguiente" pt="próxima aba" zh="下一标签页" vi="thẻ tiếp theo" />
+	<Text en="about" es="acerca de" pt="sobre" zh="关于" vi="giới thiệu" />
+	<Text en="back to Log" es="volver a Registro" pt="voltar ao Log" zh="返回日志" vi="về Nhật ký" />
+	<Text en="select" es="elegir" pt="selecionar" zh="选择" vi="chọn" />
+	<Text en="run" es="ejecutar" pt="executar" zh="执行" vi="chạy" />
+	<Text en="search all commands" es="buscar en todos los comandos" pt="buscar em todos os comandos" zh="搜索全部命令" vi="tìm trong mọi lệnh" />
+	<Text en="click or press a key to clear" es="clic o tecla para quitar" pt="clique ou tecla para limpar" zh="点击或按任意键清除" vi="nhấp hoặc nhấn phím để xóa" />
+	<Text en="Yes" es="Sí" pt="Sim" zh="是" vi="Có" />
+	<Text en="No" es="No" pt="Não" zh="否" vi="Không" />
+	<Text en="OK" es="Aceptar" pt="OK" zh="确定" vi="OK" />
+	<Text en="The choice is saved in {0} [Console] Language" es="La elección se guarda en {0} [Console] Language" pt="A escolha é salva em {0} [Console] Language" zh="选择保存在 {0} [Console] Language" vi="Lựa chọn được lưu trong {0} [Console] Language" />
+	<Text en="Chinese needs a console font with Chinese characters: Windows Terminal and a Chinese Windows have one" es="El chino necesita una fuente de consola con caracteres chinos: Windows Terminal y un Windows en chino la tienen" pt="O chinês precisa de uma fonte de console com caracteres chineses: o Windows Terminal e um Windows em chinês têm uma" zh="中文需要含中文字符的控制台字体: Windows Terminal 和中文版 Windows 自带此字体" vi="Tiếng Trung cần phông chữ console có ký tự Trung: Windows Terminal và Windows tiếng Trung có sẵn" />
+	<Text en="dialog" es="diálogo" pt="diálogo" zh="对话框" vi="hộp thoại" />
+	<Text en="{0} character" es="{0} carácter" pt="{0} caractere" zh="{0} 个字符" vi="{0} ký tự" />
+	<Text en="{0} characters" es="{0} caracteres" pt="{0} caracteres" zh="{0} 个字符" vi="{0} ký tự" />
+	<Text en="Could not copy: the clipboard is busy" es="No se pudo copiar: el portapapeles está ocupado" pt="Não foi possível copiar: a área de transferência está ocupada" zh="无法复制: 剪贴板正忙" vi="Không sao chép được: bộ nhớ tạm đang bận" />
+	<Text en="Copied {0} to the clipboard" es="{0} copiado al portapapeles" pt="{0} copiado para a área de transferência" zh="已将 {0} 复制到剪贴板" vi="Đã sao chép {0} vào bộ nhớ tạm" />
+	<Text en="Copied {0} through the terminal (OSC 52)" es="{0} copiado a través del terminal (OSC 52)" pt="{0} copiado pelo terminal (OSC 52)" zh="已通过终端复制 {0}（OSC 52）" vi="Đã sao chép {0} qua terminal (OSC 52)" />
+	<Text en="{0} Day" es="{0} día" pt="{0} dia" zh="{0} 天" vi="{0} ngày" />
+	<Text en="{0} Days" es="{0} días" pt="{0} dias" zh="{0} 天" vi="{0} ngày" />
+	<Text en="JoinServer" es="JoinServer" pt="JoinServer" zh="JoinServer" vi="JoinServer" />
+	<Text en="Disconnect account" es="Desconectar cuenta" pt="Desconectar conta" zh="断开账号" vi="Ngắt kết nối tài khoản" />
+	<Text en="Account name" es="Nombre de la cuenta" pt="Nome da conta" zh="账号名" vi="Tên tài khoản" />
+	<Text en="Message to all servers" es="Mensaje a todos los servidores" pt="Mensagem para todos os servidores" zh="向所有服务器发送消息" vi="Tin nhắn tới mọi máy chủ" />
+	<Text en="Notice to every GameServer" es="Aviso a cada GameServer" pt="Aviso para cada GameServer" zh="向每个 GameServer 发送公告" vi="Thông báo tới mọi GameServer" />
+	<Text en="Reload JoinServer" es="Recargar JoinServer" pt="Recarregar JoinServer" zh="重新加载 JoinServer" vi="Tải lại JoinServer" />
+	<Text en="config.ini [JoinServer]" es="config.ini [JoinServer]" pt="config.ini [JoinServer]" zh="config.ini [JoinServer]" vi="config.ini [JoinServer]" />
+	<Text en="DataServer" es="DataServer" pt="DataServer" zh="DataServer" vi="DataServer" />
+	<Text en="Reload DataServer" es="Recargar DataServer" pt="Recarregar DataServer" zh="重新加载 DataServer" vi="Tải lại DataServer" />
+	<Text en="config.ini [DataServer]" es="config.ini [DataServer]" pt="config.ini [DataServer]" zh="config.ini [DataServer]" vi="config.ini [DataServer]" />
+	<Text en="Fix Quest Monster Kill" es="Reparar muertes de monstruos de misión" pt="Corrigir abates de monstros de missão" zh="修复任务杀怪记录" vi="Sửa số quái nhiệm vụ đã giết" />
+	<Text en="No GameServer connected" es="Sin GameServer conectado" pt="Sem GameServer conectado" zh="需无 GameServer 连接" vi="Không có GameServer kết nối" />
+	<Text en="Fix Giant Quest" es="Reparar Giant Quest" pt="Corrigir Giant Quest" zh="修复 Giant 任务" vi="Sửa Giant Quest" />
+	<Text en="ExDataServer" es="ExDataServer" pt="ExDataServer" zh="ExDataServer" vi="ExDataServer" />
+	<Text en="Reload ExDataServer" es="Recargar ExDataServer" pt="Recarregar ExDataServer" zh="重新加载 ExDataServer" vi="Tải lại ExDataServer" />
+	<Text en="config.ini [ExDataServer]" es="config.ini [ExDataServer]" pt="config.ini [ExDataServer]" zh="config.ini [ExDataServer]" vi="config.ini [ExDataServer]" />
+	<Text en="Refresh Gens ranking" es="Actualizar ranking de Gens" pt="Atualizar ranking de Gens" zh="刷新 Gens 排名" vi="Làm mới xếp hạng Gens" />
+	<Text en="Reset event map enter limit" es="Reiniciar límite de entradas a mapas de evento" pt="Zerar limite de entradas em mapas de evento" zh="重置活动地图进入次数" vi="Đặt lại giới hạn vào bản đồ sự kiện" />
+	<Text en="No user logged in" es="Sin usuarios conectados" pt="Sem usuários conectados" zh="需无用户登录" vi="Không có người dùng đăng nhập" />
+	<Text en="Reset ItemDrop_Realm" es="Reiniciar ItemDrop_Realm" pt="Zerar ItemDrop_Realm" zh="重置 ItemDrop_Realm" vi="Đặt lại ItemDrop_Realm" />
+	<Text en="IGC_RealmItemDrop" es="IGC_RealmItemDrop" pt="IGC_RealmItemDrop" zh="IGC_RealmItemDrop" vi="IGC_RealmItemDrop" />
+	<Text en="Server" es="Servidor" pt="Servidor" zh="服务器" vi="Máy chủ" />
+	<Text en="Reload external files" es="Recargar archivos externos" pt="Recarregar arquivos externos" zh="重新加载外部文件" vi="Tải lại tệp ngoài" />
+	<Text en="MapServerInfo, AllowedIPList, ..." es="MapServerInfo, AllowedIPList, ..." pt="MapServerInfo, AllowedIPList, ..." zh="MapServerInfo, AllowedIPList, ..." vi="MapServerInfo, AllowedIPList, ..." />
+	<Text en="Reset SQL error state" es="Quitar el estado de error SQL" pt="Limpar o estado de erro SQL" zh="清除 SQL 错误状态" vi="Xóa trạng thái lỗi SQL" />
+	<Text en="Reset database statistics" es="Reiniciar estadísticas de la base de datos" pt="Zerar estatísticas do banco de dados" zh="重置数据库统计" vi="Đặt lại thống kê cơ sở dữ liệu" />
+	<Text en="Database tab" es="pestaña Base de datos" pt="aba Banco de dados" zh="数据库标签页" vi="thẻ Cơ sở dữ liệu" />
+	<Text en="Clear log view" es="Limpiar la vista del registro" pt="Limpar a visualização do log" zh="清空日志视图" vi="Xóa màn hình nhật ký" />
+	<Text en="Ctrl+L" es="Ctrl+L" pt="Ctrl+L" zh="Ctrl+L" vi="Ctrl+L" />
+	<Text en="Stop DataServer" es="Detener DataServer" pt="Parar DataServer" zh="停止 DataServer" vi="Dừng DataServer" />
+	<Text en="Main" es="Principal" pt="Principal" zh="主日志" vi="Chính" />
+	<Text en="Ctrl+L Clear view" es="Ctrl+L Limpiar vista" pt="Ctrl+L Limpar tela" zh="Ctrl+L 清空视图" vi="Ctrl+L Xóa màn hình" />
+	<Text en="Queue" es="Cola" pt="Fila" zh="队列" vi="Hàng đợi" />
+	<Text en="Module" es="Módulo" pt="Módulo" zh="模块" vi="Mô-đun" />
+	<Text en="Headcodes" es="Headcodes" pt="Headcodes" zh="协议头" vi="Headcode" />
+	<Text en="Depth" es="Prof." pt="Prof." zh="深度" vi="Độ sâu" />
+	<Text en="off" es="apagado" pt="desligado" zh="关闭" vi="tắt" />
+	<Text en="Peak" es="Pico" pt="Pico" zh="峰值" vi="Đỉnh" />
+	<Text en="Pkt/s" es="Paq/s" pt="Pct/s" zh="包/秒" vi="Gói/s" />
+	<Text en="Longest" es="Máx. espera" pt="Maior espera" zh="最长" vi="Lâu nhất" />
+	<Text en="{0} packet waiting" es="{0} paquete en espera" pt="{0} pacote aguardando" zh="{0} 个数据包等待中" vi="{0} gói tin đang chờ" />
+	<Text en="{0} packets waiting" es="{0} paquetes en espera" pt="{0} pacotes aguardando" zh="{0} 个数据包等待中" vi="{0} gói tin đang chờ" />
+	<Text en="depth = packets queued for the database" es="profundidad = paquetes en cola para la base de datos" pt="profundidade = pacotes na fila para o banco de dados" zh="深度 = 等待数据库处理的数据包" vi="độ sâu = gói tin chờ cơ sở dữ liệu" />
+	<Text en="{0} is starting" es="{0} se está iniciando" pt="{0} está iniciando" zh="{0} 正在启动" vi="{0} đang khởi động" />
+	<Text en="Engine:" es="Motor:" pt="Motor:" zh="引擎:" vi="Engine:" />
+	<Text en="Server:" es="Servidor:" pt="Servidor:" zh="服务器:" vi="Máy chủ:" />
+	<Text en="SQL state:" es="Estado SQL:" pt="Estado SQL:" zh="SQL 状态:" vi="Trạng thái SQL:" />
+	<Text en="error, check SQL_LOG ({0})" es="error, revisa SQL_LOG ({0})" pt="erro, verifique SQL_LOG ({0})" zh="错误，请检查 SQL_LOG（{0}）" vi="lỗi, xem SQL_LOG ({0})" />
+	<Text en="Commands" es="Comandos" pt="Comandos" zh="命令" vi="Lệnh" />
+	<Text en="Database" es="Base de datos" pt="Banco de dados" zh="数据库" vi="Cơ sở dữ liệu" />
+	<Text en="Name" es="Nombre" pt="Nome" zh="名称" vi="Tên" />
+	<Text en="Used by" es="Usada por" pt="Usado por" zh="使用者" vi="Dùng bởi" />
+	<Text en="Connection" es="Conexión" pt="Conexão" zh="连接" vi="Kết nối" />
+	<Text en="State" es="Estado" pt="Estado" zh="状态" vi="Trạng thái" />
+	<Text en="connected" es="conectado" pt="conectado" zh="已连接" vi="đã kết nối" />
+	<Text en="reconnecting" es="reconectando" pt="reconectando" zh="重新连接中" vi="đang kết nối lại" />
+	<Text en="down" es="caído" pt="fora do ar" zh="断开" vi="mất kết nối" />
+	<Text en="Queries" es="Consultas" pt="Consultas" zh="查询" vi="Truy vấn" />
+	<Text en="Errors" es="Errores" pt="Erros" zh="错误" vi="Lỗi" />
+	<Text en="Avg" es="Media" pt="Média" zh="平均" vi="TB" />
+	<Text en="Slow" es="Lentas" pt="Lentas" zh="慢" vi="Chậm" />
+	<Text en="Reconn" es="Reconex" pt="Reconex" zh="重连" vi="Kết nối lại" />
+	<Text en="{0} slow ({1} ms or more, SQL_LOG)" es="{0} lentas ({1} ms o más, SQL_LOG)" pt="{0} lentas ({1} ms ou mais, SQL_LOG)" zh="{0} 条慢查询（{1} 毫秒及以上，SQL_LOG）" vi="{0} chậm ({1} ms trở lên, SQL_LOG)" />
+	<Text en="slow log off" es="registro de lentas apagado" pt="log de lentas desligado" zh="慢查询日志关闭" vi="nhật ký truy vấn chậm tắt" />
+	<Text en="{0} connection" es="{0} conexión" pt="{0} conexão" zh="{0} 个连接" vi="{0} kết nối" />
+	<Text en="{0} connections" es="{0} conexiones" pt="{0} conexões" zh="{0} 个连接" vi="{0} kết nối" />
+	<Text en="{0} query" es="{0} consulta" pt="{0} consulta" zh="{0} 次查询" vi="{0} truy vấn" />
+	<Text en="{0} queries" es="{0} consultas" pt="{0} consultas" zh="{0} 次查询" vi="{0} truy vấn" />
+	<Text en="{0} error" es="{0} error" pt="{0} erro" zh="{0} 个错误" vi="{0} lỗi" />
+	<Text en="{0} errors" es="{0} errores" pt="{0} erros" zh="{0} 个错误" vi="{0} lỗi" />
+	<Text en="since start or {0}" es="desde el inicio o {0}" pt="desde o início ou {0}" zh="自启动或 {0} 以来" vi="từ khi khởi động hoặc {0}" />
+	<Text en="Last error" es="Último error" pt="Último erro" zh="最近错误" vi="Lỗi gần nhất" />
+	<Text en="Initializing…" es="Iniciando…" pt="Iniciando…" zh="正在初始化…" vi="Đang khởi tạo…" />
+	<Text en="Stopping…" es="Deteniendo…" pt="Parando…" zh="正在停止…" vi="Đang dừng…" />
+	<Text en="Active" es="Activo" pt="Ativo" zh="活动" vi="Hoạt động" />
+	<Text en="Standby" es="En espera" pt="Em espera" zh="待机" vi="Dự phòng" />
+	<Text en="SQL error" es="Error SQL" pt="Erro SQL" zh="SQL 错误" vi="Lỗi SQL" />
+	<Text en="Connected Users:" es="Usuarios conectados:" pt="Usuários conectados:" zh="已连接用户:" vi="Người dùng kết nối:" />
+	<Text en="Classic/{0}/{1}:" es="Clásico/{0}/{1}:" pt="Clássico/{0}/{1}:" zh="经典/{0}/{1}:" vi="Classic/{0}/{1}:" />
+	<Text en="Item Count:" es="Número de objetos:" pt="Contagem de itens:" zh="物品数量:" vi="Số vật phẩm:" />
+	<Text en="error" es="error" pt="erro" zh="错误" vi="lỗi" />
+	<Text en="{0} Queue:" es="Cola {0}:" pt="Fila {0}:" zh="{0} 队列:" vi="Hàng đợi {0}:" />
+	<Text en="UpTime:" es="Tiempo activo:" pt="Tempo ativo:" zh="运行时间:" vi="Thời gian chạy:" />
+	<Text en="For more visit: {0}" es="Más información en: {0}" pt="Saiba mais em: {0}" zh="更多信息请访问: {0}" vi="Xem thêm tại: {0}" />
+	<Text en="No module enabled" es="Ningún módulo activado" pt="Nenhum módulo ativado" zh="未启用任何模块" vi="Không có mô-đun nào được bật" />
+	<Text en="Hardware ID:" es="ID de hardware:" pt="ID de hardware:" zh="硬件 ID:" vi="ID phần cứng:" />
+	<Text en="Do you want to close {0}?" es="¿Quieres cerrar {0}?" pt="Deseja fechar {0}?" zh="要关闭 {0} 吗？" vi="Bạn muốn đóng {0}?" />
+	<Text en="{0} user is logged in through JoinServer" es="{0} usuario está conectado a través de JoinServer" pt="{0} usuário está conectado pelo JoinServer" zh="{0} 名用户通过 JoinServer 登录" vi="{0} người dùng đăng nhập qua JoinServer" />
+	<Text en="{0} users are logged in through JoinServer" es="{0} usuarios están conectados a través de JoinServer" pt="{0} usuários estão conectados pelo JoinServer" zh="{0} 名用户通过 JoinServer 登录" vi="{0} người dùng đăng nhập qua JoinServer" />
+	<Text en="Queued packets are saved before the database connections close" es="Los paquetes en cola se guardan antes de cerrar las conexiones a la base de datos" pt="Os pacotes na fila são salvos antes de fechar as conexões com o banco de dados" zh="排队的数据包会在数据库连接关闭前保存" vi="Gói tin trong hàng đợi được lưu trước khi đóng kết nối cơ sở dữ liệu" />
+	<Text en="Account:" es="Cuenta:" pt="Conta:" zh="账号:" vi="Tài khoản:" />
+	<Text en="Message:" es="Mensaje:" pt="Mensagem:" zh="消息:" vi="Tin nhắn:" />
+	<Text en="{0}/{1} characters, the account is logged out of JoinServer" es="{0}/{1} caracteres, la cuenta se desconecta de JoinServer" pt="{0}/{1} caracteres, a conta é desconectada do JoinServer" zh="{0}/{1} 个字符，账号将从 JoinServer 登出" vi="{0}/{1} ký tự, tài khoản bị đăng xuất khỏi JoinServer" />
+	<Text en="{0}/{1} characters, sent to every connected GameServer" es="{0}/{1} caracteres, se envía a cada GameServer conectado" pt="{0}/{1} caracteres, enviada para cada GameServer conectado" zh="{0}/{1} 个字符，发送到每个已连接的 GameServer" vi="{0}/{1} ký tự, gửi tới mọi GameServer đang kết nối" />
+	<Text en="Disconnect" es="Desconectar" pt="Desconectar" zh="断开连接" vi="Ngắt kết nối" />
+	<Text en="Send" es="Enviar" pt="Enviar" zh="发送" vi="Gửi" />
+	<Text en="Cancel" es="Cancelar" pt="Cancelar" zh="取消" vi="Hủy" />
+	<Text en="Enter an account name" es="Escribe un nombre de cuenta" pt="Digite um nome de conta" zh="请输入账号名" vi="Nhập tên tài khoản" />
+	<Text en="Enter a message" es="Escribe un mensaje" pt="Digite uma mensagem" zh="请输入消息" vi="Nhập tin nhắn" />
+	<Text en="Queues" es="Colas" pt="Filas" zh="队列" vi="Hàng đợi" />
+	<Text en="all other" es="todos los demás" pt="todos os outros" zh="其余全部" vi="mọi loại khác" />
+	<Text en="all" es="todos" pt="todos" zh="全部" vi="tất cả" />
+	<Text en="rankings" es="rankings" pt="rankings" zh="排名" vi="xếp hạng" />
+</ConsoleText>

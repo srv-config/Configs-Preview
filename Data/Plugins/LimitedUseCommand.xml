@@ -8,27 +8,94 @@
 // == File is a part of IGCN Group MuOnline Server files.
 // ============================================================
 //
-// ### LimitedUseCommand::EventInfoCommandData::Lines::Line ###
-//	EventKind: Type of event configuration applies to
+// Limited Use Command: chat commands that give items, buffs, zen or ruud, if set only a number of times per account or character
+// Needs the Limited Use Command plugin; reload on the GameServer console: data.reload.common
+// A command with UseCount above 0 counts its uses in the table IGC_LimitedUseCommand of the MuOnline database
 //
-UseCountLimitType:
-	0 - Account
-	1 - Character
-SpecialFunction:
-	0 - No special function
-	1 - Event Info CMD
-	
-EventInfoCommandData
-EventKind:
-
+// ### LimitedUseCommand::EventInfoCommandData::Lines::Line ###
+//	Lines of the event timer command (SpecialFunction 1), one per event, in EventKind order: the name of EventKind N is taken from the line at position N
+//	EventKind: Event of the line
+//		~ 0: Blood Castle
+//		~ 1: Chaos Castle
+//		~ 2: Devil Square
+//		~ 3: Golden Dragon
+//		~ 4: God of Darkness
+//		~ 5: Lord of Ferea
+//		~ 6: Medusa
+//		~ 7: Selupan
+//		~ 8: Lord Silvester
+//		~ 9: Core Magriffy
+//		~ 10: Nix
+//		~ 11: Illusion Temple
+//		~ 12: Doppelganger
+//		~ 13: Ice Wind Valley
+//		~ 14: Kanturu Event
+//		~ 15: Red Dragon
+//		~ 16: White Wizard
+//	EventType: Not used, 0
+//	Enable: Shows the line, 0/1
+//	Tag: Name of the event in the line
+//
+// ### LimitedUseCommand::EventInfoCommandData::Strings::String ###
+//	Texts of the event timer lines, taken by their position in the list, keep all four in this order
+//	Id: Position of the text
+//		~ 0: Time to the next event, %s the name, %d the minutes
+//		~ 1: Event running now, %s the name
+//		~ 2: Tag shown in front of a running event
+//		~ 3: Days to the next Ice Wind Valley, %s the name, %d the days
+//	Text: The text
+//~~ Message colour: Common.ini [EventTimerCMD]
+//
+// ### LimitedUseCommand::Command ###
+//	Id: Unique number of the command; the database counts the uses per Id, never give a used Id to another command
+//	Tag: Chat command, e.g. /xmasgift
+//	SpecialFunction: Extra action after a successful use
+//		~ 0: None
+//		~ 1: Event timer, the EventInfoCommandData lines
+//	UseCount: How many times the command can be used, 0 for no limit
+//	UseCountLimitType: What UseCount counts
+//		~ 0: Account, the uses of all its characters together
+//		~ 1: Character
+//	SuccessMessage: Text after a successful use
+//	SuccessMessageRGB: Colour of SuccessMessage, R;G;B
+//	FailMessage: Text when UseCount is reached or the items cannot be given
+//	FailMessageRGB: Colour of FailMessage, R;G;B
+//	FireworksOnSuccess: Fireworks after a successful use, 0/1
+//	MinReset: Resets needed, 0 for none
+//	MinLevel, MaxLevel: Range of level plus master level that can use the command
+//	MinVipType: VIP type needed, VIPSystem.xml, -1 for none
+//	CoinType: Coin of the price
+//		~ 1: WCoin
+//		~ 2: Goblin Points
+//	CoinValue: Price of one use, 0 for free
+//~~ Below the reset, level or VIP requirement the command does nothing, without a message
+//
+// ### LimitedUseCommand::Command::RewardItems::Item ###
+//	Items go to the character's Gremory Case
+//	ItemCat, ItemIndex: Item to give, ItemList.xml
+//	Level: Level of the item, 0-15
+//	ExpireMinutes: Minutes the item lasts, 0 for an item without time limit
+//	IsPeriod: Not used for items, ExpireMinutes decides, 0
+//	UseHex: 1 gives the item of Hex instead of ItemCat, ItemIndex and Level, 0/1
+//	Hex: The item as the database keeps it, 32 bytes in 64 hex characters, empty with UseHex 0
+//
+// ### LimitedUseCommand::Command::RewardBuffs::Buff ###
+//	ItemCat, ItemIndex: Item of the buff, a period buff item such as a seal or scroll
+//	ExpireMinutes: Minutes the buff lasts
+//	IsPeriod: 1 gives the buff, 0 gives nothing
+//
+// ### LimitedUseCommand::Command::Reward ###
+//	Zen, Ruud: Amount to add, 0 for none, at most 2000000000 in total
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
 -->
 
 <LimitedUseCommand>
 	<EventInfoCommandData>
 		<Lines>
 			<Line EventKind="0" EventType="0" Enable="1" Tag=" Blood Castle" />
-			<Line EventKind="1" EventType="0" Enable="1" Tag=" Devil Square" />
-			<Line EventKind="2" EventType="0" Enable="1" Tag=" Chaos Castle" />
+			<Line EventKind="1" EventType="0" Enable="1" Tag=" Chaos Castle" />
+			<Line EventKind="2" EventType="0" Enable="1" Tag=" Devil Square" />
 			<Line EventKind="3" EventType="0" Enable="1" Tag=" Golden Dragon" />
 			<Line EventKind="4" EventType="0" Enable="1" Tag=" God of Darkness" />
 			<Line EventKind="5" EventType="0" Enable="1" Tag=" Lord of Ferea" />
@@ -55,23 +122,31 @@ EventKind:
 	
 	<Command Id="0" Tag="/xmasgift" SpecialFunction="0" UseCount="100" UseCountLimitType="1" SuccessMessage=" XMAS GIFT REWARDED" SuccessMessageRGB="255;55;128" FailMessage=" YOU ALREADY USED XMAS GIFT" FailMessageRGB="255;0;0" FireworksOnSuccess="1" MinReset="0" MinLevel="1" MaxLevel="999" MinVipType="0" CoinType="1" CoinValue="100">
 		<RewardItems>
-			<Item ItemCat="14" ItemIndex="221" Level="0" ExpireMinutes="10800" IsPeriod="0" UseHex="1" Hex="1D005A0000000000007800FFFFFFFFFF0005AF16FFFFF005070101202030304" /> <!--Kundun Greed-->
+			<Item ItemCat="14" ItemIndex="221" Level="0" ExpireMinutes="10800" IsPeriod="0" UseHex="1" Hex="DD0001000000000000E000FFFFFFFFFF00000000FFFFFFFFFFFFFFFFFFFFFFFF" /> <!-- Kundun's Greed -->
 		</RewardItems>
 		
 		<RewardBuffs>
-			<Buff ItemCat="13" ItemIndex="93" ExpireMinutes="60" IsPeriod="1" />
+			<Buff ItemCat="13" ItemIndex="93" ExpireMinutes="60" IsPeriod="1" /> <!-- Master Seal of Ascension -->
 		</RewardBuffs>
+		
+		<Reward Zen="0" Ruud="0" />
 	</Command>
 	
-	<Command Id="1" Tag="/buyzen" SpecialFunction="0" UseCount="0" UseCountLimitType="1" SuccessMessage=" PURCHASED ZEN" SuccessMessageRGB="255;55;128" FailMessage=" Zen buy failed" FailMessageRGB="255;0;0" FireworksOnSuccess="1" CoinType="1" CoinValue="100">
+	<Command Id="1" Tag="/buyzen" SpecialFunction="0" UseCount="0" UseCountLimitType="1" SuccessMessage=" PURCHASED ZEN" SuccessMessageRGB="255;55;128" FailMessage=" Zen buy failed" FailMessageRGB="255;0;0" FireworksOnSuccess="1" MinReset="0" MinLevel="0" MaxLevel="9999" MinVipType="-1" CoinType="1" CoinValue="100">
+		<RewardItems />
+		<RewardBuffs />
 		<Reward Zen="1000000" Ruud="0" />
 	</Command>
 	
-	<Command Id="2" Tag="/buyruud" SpecialFunction="0" UseCount="0" UseCountLimitType="1" SuccessMessage=" PURCHASED RUUD" SuccessMessageRGB="255;55;128" FailMessage=" RUUD buy failed" FailMessageRGB="255;0;0" FireworksOnSuccess="1" CoinType="2" CoinValue="100">
+	<Command Id="2" Tag="/buyruud" SpecialFunction="0" UseCount="0" UseCountLimitType="1" SuccessMessage=" PURCHASED RUUD" SuccessMessageRGB="255;55;128" FailMessage=" RUUD buy failed" FailMessageRGB="255;0;0" FireworksOnSuccess="1" MinReset="0" MinLevel="0" MaxLevel="9999" MinVipType="-1" CoinType="2" CoinValue="100">
+		<RewardItems />
+		<RewardBuffs />
 		<Reward Zen="0" Ruud="1000000" />
 	</Command>
 	
-	<Command Id="3" Tag="/eventinfo" SpecialFunction="1" UseCount="0" UseCountLimitType="1" SuccessMessage=" Event Info" SuccessMessageRGB="255;55;128" FailMessage=" Event Info CMD failed" FailMessageRGB="255;0;0" FireworksOnSuccess="0" CoinType="1" CoinValue="0">
-	
+	<Command Id="3" Tag="/eventinfo" SpecialFunction="1" UseCount="0" UseCountLimitType="1" SuccessMessage=" Event Info" SuccessMessageRGB="255;55;128" FailMessage=" Event Info CMD failed" FailMessageRGB="255;0;0" FireworksOnSuccess="0" MinReset="0" MinLevel="0" MaxLevel="9999" MinVipType="-1" CoinType="1" CoinValue="0">
+		<RewardItems />
+		<RewardBuffs />
+		<Reward Zen="0" Ruud="0" />
 	</Command>
 </LimitedUseCommand>

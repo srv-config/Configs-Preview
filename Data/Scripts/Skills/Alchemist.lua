@@ -296,7 +296,7 @@ function MagicalShot_Alchemist(oPlayer, oTarget, InDamage)
 		MagicAttackPower = Formula.GetValue(FORMULA_TYPE_COMBATPOWER, 200, Energy)
 	end
 
-	local OutDamage = (InDamage * 1.0) * MagicAttackPower / 100
+	local OutDamage = InDamage * MagicAttackPower / 100
 
 	return OutDamage
 end

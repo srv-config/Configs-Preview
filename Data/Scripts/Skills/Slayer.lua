@@ -410,12 +410,12 @@ function BatFlockMastery(oPlayer, oTarget, InDamage)
 end
 
 -- SkillID: 787, Demolish Strengthener
-function DemolishStrengthener(oPlayer, SkillTreeValue)
+function DemolishStrengthener(oPlayer)
 	local Strength = Stats.Get(oPlayer, STAT_STRENGTH, STAT_BOTHTYPE)
 	local Agility = Stats.Get(oPlayer, STAT_AGILITY, STAT_BOTHTYPE)
 	local SkillEffect = ((Strength / 8) + (Agility / 28) + 120)
 	local SkillTime = 60
-	SkillEffect = SkillEffect * 0.03 + SkillTreeValue
+	SkillEffect = SkillEffect * 0.03
 
 	return SkillEffect, SkillTime
 end

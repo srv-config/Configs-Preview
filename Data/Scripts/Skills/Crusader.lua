@@ -282,7 +282,7 @@ function StrikeOfDestructionStrengthener_Crusader(oPlayer, oTarget, InDamage, Ba
 end
 
 -- SkillID: 809, Strike of Destruction Mastery
-function StrikeOfDestructionMastery_Crusader(oPlayer, oTarget, InDamage, BarrageCount, SkillTreeValue)
+function StrikeOfDestructionMastery_Crusader(oPlayer, oTarget, InDamage, BarrageCount)
 	local Strength = Stats.Get(oPlayer, STAT_STRENGTH, STAT_BOTHTYPE)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local DivineAttackPower = 100
@@ -294,9 +294,9 @@ function StrikeOfDestructionMastery_Crusader(oPlayer, oTarget, InDamage, Barrage
 	local OutDamage = 0
 
 	if (BarrageCount == 1) then
-		OutDamage = ((InDamage * 0.8) * (DivineAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 0.8) * DivineAttackPower / 100
 	elseif (BarrageCount == 2) then
-		OutDamage = ((InDamage * 1.0) * (DivineAttackPower + SkillTreeValue)) / 100
+		OutDamage = (InDamage * 1.0) * DivineAttackPower / 100
 	end
 
 	return OutDamage

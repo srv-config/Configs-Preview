@@ -419,7 +419,7 @@ function DarkSideMastery(oPlayer, oTarget, InDamage)
 end
 
 -- SkillID: 564, Dragon Slasher Strengthener
-function DragonSlasherStrengthener(oPlayer, oTarget, InDamage, SkillBonus)
+function DragonSlasherStrengthener(oPlayer, oTarget, InDamage)
 	local Strength = Stats.Get(oPlayer, STAT_STRENGTH, STAT_BOTHTYPE)
 	local Energy = Stats.Get(oPlayer, STAT_ENERGY, STAT_BOTHTYPE)
 	local AOEAttackPower = 100
@@ -431,9 +431,9 @@ function DragonSlasherStrengthener(oPlayer, oTarget, InDamage, SkillBonus)
 	local OutDamage = 0
 
 	if (oTarget.Type == OBJ_USER) then -- User
-		OutDamage = (InDamage + SkillBonus) * AOEAttackPower / 100
+		OutDamage = InDamage * AOEAttackPower / 100
 	else -- Monster
-		OutDamage = (InDamage + SkillBonus) * 3.0 * AOEAttackPower / 100
+		OutDamage = InDamage * 3.0 * AOEAttackPower / 100
 	end
 
 	return OutDamage
